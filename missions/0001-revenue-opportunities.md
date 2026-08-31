@@ -1,7 +1,7 @@
 ---
 id: 0001
 title: Revenue-generating software opportunities
-status: active
+status: paused
 started: 2026-08-31
 ended:
 supersedes:
@@ -103,11 +103,18 @@ research direction once the laboratory structure itself was established
   needed — it's specific enough to this lab's own conventions that no
   generic competitor could exist.
 
+- 2026-08-31: Paused (not concluded/abandoned) in favor of
+  [mission 0003](0003-agent-research-and-innovation.md): the operator
+  wants the lab focused on agent research/innovation next. Resumable
+  later — the open strategic question below is exactly where to pick back
+  up.
+
 ## Outcome
 
-Not yet concluded. Two portfolio entries exist (`linkcheck`, `labcheck`),
-both validated as internal tooling; only `linkcheck` was checked as a
-revenue opportunity and invalidated. Open strategic question: keep adding
-narrowly lab-specific tools (safe from the crowding bias, but with no
-product upside by construction), or look for a middle ground — narrow to
-*a* specific context, not necessarily this lab's own.
+Paused, not concluded. Two portfolio entries exist (`linkcheck`,
+`labcheck`), both validated as internal tooling; only `linkcheck` was
+checked as a revenue opportunity and invalidated. Open strategic question
+for whenever this resumes: keep adding narrowly lab-specific tools (safe
+from the crowding bias, but with no product upside by construction), or
+look for a middle ground — narrow to *a* specific context, not necessarily
+this lab's own.

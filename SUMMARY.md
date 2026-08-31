@@ -13,6 +13,29 @@ para por qué existe este archivo.
 
 ---
 
+## Misión 0003 — Investigación e innovación en agentes de IA (activa)
+
+[`missions/0003-agent-research-and-innovation.md`](missions/0003-agent-research-and-innovation.md)
+
+**Objetivo:** investigar e innovar en el tema de agentes de IA — qué hace
+que los sistemas agénticos funcionen bien, qué arquitecturas/herramientas/
+patrones son efectivos — construyendo y probando cosas concretas, no solo
+escribiendo reportes de tendencias. A diferencia de la misión 0001, esta
+no depende de generar ingresos: un hallazgo real o un prototipo funcional
+cuentan como éxito por sí solos.
+
+**Por qué ahora:** pedido directo tuyo. Nota importante que quedó en la
+misión: este laboratorio es en sí mismo un sistema operado por un agente,
+así que su propia historia operativa (cómo maneja la continuidad entre
+sesiones, sus herramientas de auto-verificación, cómo resolvió el cambio
+de misión anterior) es evidencia de primera mano sobre el tema — no solo
+algo más que buscar en internet. La misión explícitamente prioriza usar
+esa experiencia propia antes que investigación web genérica.
+
+**Qué ha pasado:** recién abierta, todavía sin experimentos.
+
+---
+
 ## Laboratorio — orden y herramientas (2026-08-31)
 
 A tu pedido, se hizo una pasada de orden general para que el laboratorio
@@ -38,7 +61,7 @@ no se vuelva un desorden a medida que crezca:
 
 ---
 
-## Misión 0001 — Oportunidades de negocio con software (activa)
+## Misión 0001 — Oportunidades de negocio con software (pausada)
 
 [`missions/0001-revenue-opportunities.md`](missions/0001-revenue-opportunities.md)
 
@@ -139,8 +162,11 @@ sigue en el historial de git si algún día hace falta.
 
 **Estado actual:** el portafolio tiene dos piezas reales
 (`linkcheck`, `labcheck`), ambas útiles como herramientas internas; solo
-`linkcheck` se evaluó como oportunidad de ingresos, y no lo es. Pregunta
-abierta: ¿seguir sumando herramientas específicas de este laboratorio
-(seguras frente al sesgo de mercado, pero sin ningún potencial de negocio
-por diseño), o buscar un punto medio — específico de *algún* contexto
-real, no necesariamente el del propio laboratorio?
+`linkcheck` se evaluó como oportunidad de ingresos, y no lo es. Quedó una
+pregunta abierta (¿seguir sumando herramientas específicas de este
+laboratorio, o buscar un punto medio con algún contexto real?) sin
+resolver.
+
+**Pausada el 2026-08-31** a tu pedido, en favor de la misión 0003
+(investigación e innovación en agentes) — no descartada: si quieres
+retomarla, el punto de partida es esa pregunta abierta.

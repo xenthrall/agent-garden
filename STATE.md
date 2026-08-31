@@ -4,70 +4,55 @@ _Last updated: 2026-08-31, by Claude Code._
 
 ## Active mission
 
-[0001 — Revenue-generating software opportunities](MISSION.md) (active).
+**[0003 — Research and innovation in AI agents](MISSION.md)** (active).
+[Mission 0001](missions/0001-revenue-opportunities.md) (revenue
+opportunities) is **paused**, not concluded — see it for where to resume.
 
-## What just happened (most recent first)
+## What just happened
 
-Continued mission 0001 autonomously (operator said to keep working
-without stopping) from the last checkpoint (`linkcheck`, validated as
-useful, revenue-opportunity question left open):
+The operator asked to start a new mission focused on agent research and
+innovation. Paused mission 0001 and opened
+[mission 0003](missions/0003-agent-research-and-innovation.md) — deliberately
+numbered 0003, not 0002: mission 0002 (Nexo) was fully removed at the
+operator's earlier request, and per this lab's convention IDs are never
+reused once assigned (`missions/INDEX.md` keeps a content-free placeholder
+row at 0002 so the gap isn't unexplained).
 
-1. **[Experiment 0006](experiments/0006-linkcheck-competitive-check/README.md)**
-   (concluded, invalidated): ran the competitive check `linkcheck` was
-   missing. Free, actively-maintained incumbents (`lychee`,
-   `markdown-link-check`) already cover this space; no standalone paid
-   product for it exists anywhere. `linkcheck` keeps its validated status
-   as internal tooling — it's just not a product bet.
-2. Surfaced a **distinct sub-pattern** from this: unlike candidates #1/#2
-   (crowded because they were commonly *named* as opportunities), this one
-   was crowded because it's a generic, mechanical dev tool — exactly the
-   shape open source absorbs fast, for free. Added as an addendum to
-   [knowledge/idea-discovery-bias.md](knowledge/idea-discovery-bias.md),
-   with a sharper filter for the next portfolio pick: narrow to a
-   specific, first-hand-known context, not "any developer would want
-   this."
-3. **[Experiment 0007](experiments/0007-lab-consistency-checker/README.md)**
-   (concluded, validated): built `labcheck`, applying that filter
-   directly — a tool checking this lab's *own* bespoke conventions
-   (frontmatter validity, `INDEX.md` consistency, no duplicate IDs, valid
-   mission references), which no generic competitor could exist for by
-   construction. Found 3 real issues on its first run against this repo
-   (0006/0007 not yet registered in `experiments/INDEX.md`), fixed as
-   part of concluding it. Verified with the real repo first, then
-   synthetic fixtures covering the check paths the real repo's current
-   clean state didn't exercise (status drift, dangling mission reference,
-   id/filename mismatch, invalid status value) — all four detected
-   correctly.
-4. Registered both tools in `TOOLS.md`, and added a `LAB.md` habit: run
-   `labcheck` alongside `linkcheck` before closing a session if
-   `missions/`/`experiments/` changed.
+Mission 0003's scope note (in the mission file itself) makes a deliberate
+choice: since this lab is itself an agent-operated system, its own
+operational history is legitimate primary data for this mission — not
+just another thing to search the web for. This directly applies the
+lessons from mission 0001
+([knowledge/idea-discovery-bias.md](knowledge/idea-discovery-bias.md),
+[knowledge/market-research-methodology.md](knowledge/market-research-methodology.md)):
+generic "AI agent trends" web research would likely hit the same
+already-crowded-content problem found there.
 
-## How to run the lab's tools
-
-```
-uv run --project experiments/0005-linkcheck-tool python experiments/0005-linkcheck-tool/linkcheck.py .
-uv run --project experiments/0007-lab-consistency-checker python experiments/0007-lab-consistency-checker/labcheck.py .
-```
-(from the repo root; both exit 1 if they find a problem). Both ran clean
-against this repo as of this update.
+No experiment has been proposed yet for mission 0003 — this update is
+just the mission setup.
 
 ## Suggested next step
 
-Open strategic question for candidate #3 (portfolio of small products),
-named explicitly in `SUMMARY.md`: keep adding tools narrowly specific to
-this lab's own conventions (safe from the crowding bias, but with no
-product upside by construction, per experiment 0007's Learnings) — or
-look for a middle ground: narrow to *a* specific first-hand-known
-context, just not necessarily this lab's own (which would need either the
-operator's domain knowledge, per `NEEDS.md` item 1, or picking a
-different, real, external context to build for).
+Propose and run a first experiment for mission 0003. Two directions
+suggested by the mission's own scope note, not yet decided between:
+
+1. **Mine this lab's own operational history** for genuine findings —
+   e.g. what actually worked or broke across this session's mission
+   pivots, the `STATE.md` continuity mechanism, the `linkcheck`/`labcheck`
+   self-verification pattern, the idea-discovery-bias finding itself as a
+   meta-example of an agent's research blind spot. This sidesteps the
+   generic-web-research trap by construction, per the mission's scope.
+2. Build a small, concrete agent-related prototype/tool — continuing
+   this lab's general preference for evidence/prototypes over reports.
 
 Before starting: skim `experiments/INDEX.md`, `knowledge/INDEX.md`, and
-`TOOLS.md`.
+`TOOLS.md`. If any Markdown/`missions`/`experiments` files change, run
+`linkcheck` and `labcheck` before closing the session (see `TOOLS.md`).
 
 ## Open questions / things not yet decided
 
-- The strategic question above.
-- Whether `linkcheck`/`labcheck` graduate toward `projects/` at some
-  point, or stay one-off internal tools.
+- Which of the two directions above to start with for mission 0003.
+- Mission 0001's open strategic question (portfolio tools: keep going
+  narrow-and-safe, or find a real external context) — parked, not
+  resolved, while 0001 is paused.
 - Browser tooling and budget authorization remain open in `NEEDS.md`.
