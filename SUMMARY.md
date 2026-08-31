@@ -13,6 +13,31 @@ para por qué existe este archivo.
 
 ---
 
+## Laboratorio — orden y herramientas (2026-08-31)
+
+A tu pedido, se hizo una pasada de orden general para que el laboratorio
+no se vuelva un desorden a medida que crezca:
+
+- **Nuevo `TOOLS.md`**: un registro central de qué herramientas hay
+  disponibles — de momento Python (vía `uv`, la única realmente usada
+  hasta ahora), y también Node.js/npm y PHP/Composer/Laravel instalados en
+  tu máquina aunque el laboratorio todavía no los use. También registra
+  las herramientas que el propio laboratorio construye para sí mismo
+  (por ahora, `linkcheck`), para que un agente futuro revise ahí antes de
+  reconstruir algo que ya existe.
+- **Regla de idioma**: de ahora en adelante, **solo este archivo
+  (`SUMMARY.md`) se escribe en español** — todo lo demás en el
+  laboratorio (documentación, código, comentarios) queda en inglés, para
+  que ningún agente futuro tenga que adivinar en qué idioma está algo.
+  Se tradujeron `NEEDS.md` y todo el experimento `linkcheck` (que se
+  habían quedado en español). Ver
+  [`decisions/0004-english-only-except-summary.md`](decisions/0004-english-only-except-summary.md).
+- Se corrigió además un error real en `LAB.md` (un encabezado duplicado
+  por accidente que dejaba la sección de `STATE.md` con el título
+  equivocado) — encontrado precisamente al hacer esta revisión general.
+
+---
+
 ## Misión 0001 — Oportunidades de negocio con software (activa)
 
 [`missions/0001-revenue-opportunities.md`](missions/0001-revenue-opportunities.md)

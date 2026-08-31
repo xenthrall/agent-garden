@@ -1,16 +1,18 @@
-"""linkcheck: encuentra enlaces relativos rotos en un arbol de archivos
-Markdown.
+"""linkcheck: finds broken relative links across a tree of Markdown files.
 
-Uso: uv run python linkcheck.py [directorio]   (por defecto: directorio actual)
-Codigo de salida: 0 si no hay enlaces rotos, 1 si encuentra alguno (util
-para un hook de pre-commit o un paso de CI).
+Usage: uv run python linkcheck.py [directory]   (defaults to the current directory)
+Exit code: 0 if no broken links, 1 if it finds any (useful for a
+pre-commit hook or a CI step).
 
-Alcance deliberado de prototipo (ver README.md de este experimento):
-- Solo enlaces relativos de la forma [texto](ruta) y ![alt](ruta) -- no
-  valida URLs externas (http/https), ni anclas (#seccion) dentro del
-  archivo destino, solo que el archivo/recurso exista.
-- Ignora bloques de codigo (``` ... ```) para no marcar como enlaces
-  ejemplos de sintaxis markdown dentro de documentacion sobre markdown.
+Deliberate prototype scope (see this experiment's README.md):
+- Only relative links of the form [text](path) and ![alt](path) -- does
+  not validate external URLs (http/https), nor anchors (#section) inside
+  the target file, only that the file/resource exists.
+- Ignores fenced code blocks (``` ... ```) and single-backtick inline code
+  spans, so Markdown-syntax examples inside documentation about Markdown
+  aren't flagged as links. Double-backtick-delimited inline code (used to
+  show a literal backtick) is a known, accepted gap -- not worth a full
+  Markdown parser for this prototype's scope.
 """
 
 import re
@@ -69,14 +71,14 @@ def check_tree(root: Path) -> list[BrokenLink]:
 def main(argv: list[str]) -> int:
     root = Path(argv[1]) if len(argv) > 1 else Path.cwd()
     if not root.is_dir():
-        print(f"error: '{root}' no es un directorio", file=sys.stderr)
+        print(f"error: '{root}' is not a directory", file=sys.stderr)
         return 2
 
     broken = check_tree(root)
 
     if not broken:
         total_files = len(list(root.rglob("*.md")))
-        print(f"OK — sin enlaces rotos ({total_files} archivos .md revisados en {root})")
+        print(f"OK — no broken links ({total_files} .md files checked in {root})")
         return 0
 
     by_file: dict[Path, list[BrokenLink]] = {}
@@ -86,9 +88,9 @@ def main(argv: list[str]) -> int:
     for source_file, items in by_file.items():
         print(f"{source_file.relative_to(root)}")
         for item in items:
-            print(f"  ✗ [{item.target}] -> no existe: {item.resolved}")
+            print(f"  ✗ [{item.target}] -> does not exist: {item.resolved}")
 
-    print(f"\n{len(broken)} enlace(s) roto(s) en {len(by_file)} archivo(s).")
+    print(f"\n{len(broken)} broken link(s) in {len(by_file)} file(s).")
     return 1
 
 

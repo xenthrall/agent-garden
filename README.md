@@ -21,7 +21,11 @@ Everything else follows from those three files. If you're the lab's human
 operator rather than an agent, **[SUMMARY.md](SUMMARY.md)** is a faster
 human-readable catch-up on what's happened per mission, and
 **[NEEDS.md](NEEDS.md)** lists what agents have identified they need from
-you to keep the lab progressing — both in Spanish.
+you to keep the lab progressing.
+
+**Language**: everything in this lab is written in English, with exactly
+one exception — `SUMMARY.md` is in Spanish, for the operator's quick
+reading. See [decision 0004](decisions/0004-english-only-except-summary.md).
 
 ## Layout
 
@@ -35,16 +39,18 @@ you to keep the lab progressing — both in Spanish.
 | `knowledge/` | Distilled, durable findings — the things worth remembering. |
 | `decisions/` | Records of significant decisions about the lab itself (not experiments). |
 | `projects/` | Prototypes/products that graduated out of experiments into ongoing work. |
+| `TOOLS.md` | Registry of what tools/environments are available, and what the lab has built for itself. |
+| `NEEDS.md` | What the lab needs from the operator to keep progressing (tools, budget, decisions). |
 
 Details on each of these — including templates and the ID/status conventions
 they use — live in `LAB.md`.
 
 ## Tools
 
-Python work is managed with [`uv`](https://docs.astral.sh/uv/), one project
-per experiment or project directory (no shared/global environment). See
-`LAB.md` for conventions. No other tooling is assumed; new capabilities are
-added and documented as the lab acquires them.
+See **[TOOLS.md](TOOLS.md)** for what's actually available (Python via
+`uv`, plus what else the environment offers) and what the lab has built
+for itself. Check it before assuming something isn't available, and
+before building a tool that might already exist.
 
 ## License
 

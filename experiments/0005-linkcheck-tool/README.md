@@ -1,7 +1,7 @@
 ---
 id: 0005
 mission: 0001
-title: "linkcheck — primera entrada del candidato #3 (portafolio de productos pequeños)"
+title: "linkcheck — first entry for candidate #3 (portfolio of small products)"
 status: concluded
 outcome: validated
 started: 2026-08-31
@@ -10,102 +10,100 @@ ended: 2026-08-31
 
 ## Question / hypothesis
 
-Candidato #3 en
+Candidate #3 in
 [knowledge/revenue-opportunity-candidates.md](../../knowledge/revenue-opportunity-candidates.md)
-propone "portafolio de productos pequeños" como modelo de operación, no
-como una apuesta a un nicho oculto. Pregunta de este experimento: ¿se
-puede construir y verificar una primera entrada de ese portafolio en poco
-tiempo, eligiendo algo cuya utilidad no dependa de adivinar un hueco de
-mercado (el problema estructural que invalidó los candidatos #1 y #2 —
-ver [knowledge/idea-discovery-bias.md](../../knowledge/idea-discovery-bias.md))?
+proposes "portfolio of small products" as an operating model, not a bet on
+a hidden niche. Question for this experiment: can a first entry in that
+portfolio be built and verified quickly, choosing something whose
+usefulness doesn't depend on guessing a market gap (the structural problem
+that invalidated candidates #1 and #2 — see
+[knowledge/idea-discovery-bias.md](../../knowledge/idea-discovery-bias.md))?
 
 ## Why this, why now
 
-Después de que el operador pidiera eliminar una dirección distinta que se
-había probado brevemente y redirigir el laboratorio de vuelta a "construir
-cosas que tal vez sean útiles o investigar campos que puedan ser útiles",
-se retomó la misión 0001 en el punto donde quedó tras el experimento 0003:
-dos candidatos invalidados, uno sin probar. En vez de repetir el mismo
-tipo de investigación web genérica que ya mostró su techo, se decidió
-construir directamente una primera pieza del portafolio.
+After the operator asked to remove a different direction that had been
+tried briefly and redirect the lab back to "build things that might be
+useful, or investigate fields that might be useful," mission 0001 was
+resumed from where experiment 0003 left off: two invalidated candidates,
+one untested. Rather than repeating the same kind of generic web research
+that had already shown its ceiling, the decision was to build a first
+portfolio piece directly.
 
 ## Method
 
-Proyecto Python con `uv` (`uv init --app`, sin dependencias externas — solo
-librería estándar) en `experiments/0005-linkcheck-tool/`:
+Python project with `uv` (`uv init --app`, no external dependencies —
+standard library only) in `experiments/0005-linkcheck-tool/`:
 
-- `linkcheck.py` — CLI que recorre un árbol de archivos `.md`, extrae
-  enlaces relativos `[texto](ruta)`, ignora URLs externas/anclas/enlaces
-  dentro de bloques de código, resuelve cada ruta relativa al archivo (o a
-  la raíz si empieza con `/`), y reporta las que no existen. Código de
-  salida 1 si encuentra rotos, 0 si no.
+- `linkcheck.py` — a CLI that walks a tree of `.md` files, extracts
+  relative links `[text](path)`, ignores external URLs/anchors/links
+  inside code blocks, resolves each path relative to the file (or to the
+  root if it starts with `/`), and reports the ones that don't exist. Exit
+  code 1 if it finds broken links, 0 otherwise.
 
-Verificación en dos pasos:
+Verification in two steps:
 
-1. **Fixture sintético** (`/tmp`, no versionado): un árbol con un enlace
-   bueno, uno roto, uno externo, uno de solo-ancla, y uno dentro de un
-   bloque de código de ejemplo. Confirmó que detecta exactamente el roto
-   (1 de 5) y códigos de salida correctos (1 con roto, 0 sin roto).
-2. **Uso real**: se corrió contra este mismo repositorio (`agent-garden`)
-   completo.
+1. **Synthetic fixture** (`/tmp`, not versioned): a tree with one good
+   link, one broken, one external, one anchor-only, and one inside an
+   example code block. Confirmed it detects exactly the broken one (1 of
+   5) and correct exit codes (1 with broken links, 0 without).
+2. **Real use**: run against this repository (`agent-garden`) itself, in
+   full.
 
 ## Result
 
-**Validado, y con una demostración real, no solo una prueba sintética**:
-al correr `linkcheck` contra `agent-garden`, encontró **3 enlaces rotos
-reales** en `STATE.md` — restos de referencias a archivos que se acababan
-de borrar en esta misma sesión (limpieza de una dirección descartada por
-el operador) y que aún no se habían corregido en ese archivo. Es decir, la
-herramienta hizo su trabajo genuinamente útil en su primer uso real, no en
-un caso de prueba inventado.
+**Validated, with a real demonstration, not just a synthetic test**:
+running `linkcheck` against `agent-garden` found **3 genuinely broken
+links** in `STATE.md` — leftover references to files that had just been
+deleted in this same session (cleanup of a direction the operator
+dropped) and hadn't been fixed in that file yet. In other words, the tool
+did genuinely useful work on its first real use, not on a made-up test
+case.
 
-Tras corregir `STATE.md`, se volvió a correr `linkcheck` contra el
-repositorio completo. Esta segunda corrida reveló un **falso positivo
-real**: el propio `README.md` de este experimento, al describir la sintaxis
-de enlace con un ejemplo en código inline de un solo backtick, fue marcado
-como enlace roto — la herramienta solo ignoraba bloques de código
-delimitados con triple backtick, no código inline. Se corrigió
-(`strip_code` ahora también elimina spans de código inline de un backtick
-antes de buscar enlaces).
+After fixing `STATE.md`, `linkcheck` was run again against the full
+repository. This second run revealed a **real false positive**: this
+experiment's own `README.md`, while describing the link syntax with a
+single-backtick inline-code example, got flagged as a broken link — the
+tool only ignored triple-backtick-delimited code blocks, not inline code.
+Fixed (`strip_code` now also strips single-backtick inline code spans
+before looking for links).
 
-Al redactar esa misma corrección, apareció un **segundo falso positivo**
-del mismo tipo: código inline delimitado con backticks dobles (la sintaxis
-markdown para mostrar un backtick literal dentro del código) no lo cubre
-la expresión regular usada, que solo reconoce pares de un backtick. Se
-optó por **no perseguir esto como bug** — para un prototipo de este
-alcance (ver README de la herramienta), es un límite conocido y aceptado,
-no un caso que valga la pena resolver con un parser de Markdown completo;
-se evitó simplemente usando comillas simples en vez de backticks dobles en
-la prosa de este documento.
+While writing that same fix, a **second false positive** of the same kind
+showed up: inline code delimited with double backticks (the Markdown
+syntax for showing a literal backtick inside code) isn't covered by the
+regex used, which only recognizes single-backtick pairs. The choice was
+made to **not chase this as a bug** — for a prototype at this scope (see
+the tool's own README), it's a known, accepted limitation, not something
+worth solving with a full Markdown parser; it was simply avoided by using
+plain quotes instead of double backticks in this document's prose.
 
 ## Learnings
 
-- Elegir una primera apuesta de "portafolio" por **utilidad verificable de
-  inmediato** (en vez de por sospecha de mercado desatendido) esquiva por
-  completo el problema de `idea-discovery-bias.md` — no importa si
-  "verificador de enlaces markdown" es una categoría común o no, porque no
-  se está apostando a que sea un hueco de mercado, solo a que sea útil, y
-  eso se pudo comprobar en el momento.
-- El mismo mecanismo (INDEX.md, SUMMARY.md, cross-links entre `missions/`,
-  `experiments/`, `knowledge/`) que este laboratorio usa para su propia
-  memoria es exactamente el tipo de "árbol de markdown con enlaces
-  relativos" que la herramienta protege — hay una oportunidad natural de
-  que el propio laboratorio sea el primer usuario recurrente de sus
-  productos, no solo el lugar donde se prototipan.
-- El uso real encontró un bug real (falso positivo con código inline) que
-  el fixture sintético inicial no cubría — confirma que probar contra un
-  repositorio de verdad, con contenido que nadie escribió pensando en la
-  herramienta, vale más que ampliar casos de prueba sintéticos a mano.
+- Picking a first "portfolio" bet based on **immediately verifiable
+  usefulness** (rather than a suspected market gap) sidesteps the problem
+  in `idea-discovery-bias.md` entirely — it doesn't matter whether
+  "Markdown link checker" is a common category or not, because the bet
+  isn't that it's a market gap, only that it's useful, and that could be
+  confirmed on the spot.
+- The same mechanism (INDEX.md, SUMMARY.md, cross-links between
+  `missions/`, `experiments/`, `knowledge/`) this lab uses for its own
+  memory is exactly the kind of "tree of Markdown with relative links"
+  the tool protects — there's a natural opportunity for the lab itself to
+  be a recurring user of its own products, not just the place where they
+  get prototyped.
+- Real use found a real bug (inline-code false positive) that the initial
+  synthetic fixture didn't cover — confirms that testing against a real
+  repository, with content nobody wrote with the tool in mind, is worth
+  more than hand-expanding synthetic test cases.
 
 ## Next
 
-- No se investigó si "verificador de enlaces markdown" tiene ya
-  competencia establecida (existen herramientas similares como
-  `markdown-link-check` o `lychee`) — deliberado: la utilidad de esta
-  primera pieza no depende de esa validación de mercado, a diferencia de
-  los candidatos #1/#2. Si en algún momento se considera convertir esto en
-  un producto real (no solo herramienta interna), sí valdría la pena ese
-  chequeo competitivo antes de invertir más.
-- Sugerido en `STATE.md`: decidir si vale la pena mantener `linkcheck`
-  como parte del flujo de trabajo del propio laboratorio (correrlo antes
-  de cerrar una sesión), independientemente de si se vuelve un producto.
+- Whether "Markdown link checker" already has established competition
+  (similar tools exist, e.g. `markdown-link-check` or `lychee`) wasn't
+  investigated — deliberately: this first piece's usefulness doesn't
+  depend on that market validation, unlike candidates #1/#2. If turning
+  this into a real product (not just an internal tool) is ever
+  considered, that competitive check would be worth doing before
+  investing further.
+- Suggested in `STATE.md`: decide whether it's worth keeping `linkcheck`
+  as part of the lab's own workflow (running it before closing a
+  session), independent of whether it ever becomes a product.

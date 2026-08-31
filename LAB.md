@@ -128,15 +128,18 @@ ever disagrees with them.
 `NEEDS.md` at the repo root is where agents record what the lab actually
 needs to keep progressing — tools, data/knowledge access, resources, or a
 decision only the operator can make — see
-[decision 0003](decisions/0003-needs-file.md). Only add an entry when a
-real blocker was hit doing real work (link the experiment/knowledge file
-that surfaced it); don't speculatively list tools that might someday help.
-When something gets resolved, mark it resolved in place rather than
-deleting it. Like `SUMMARY.md`, it's a convenience/communication file, not
-a source of truth, and work should continue within current constraints
-rather than stalling on an unmet need.
+[decision 0003](decisions/0003-needs-file.md) for why it exists (its
+language choice was later corrected to English by
+[decision 0004](decisions/0004-english-only-except-summary.md)). Only add
+an entry when a real blocker was hit doing real work (link the
+experiment/knowledge file that surfaced it); don't speculatively list
+tools that might someday help. When something gets resolved, mark it
+resolved in place rather than deleting it. Like `SUMMARY.md`, it's edited
+in place over time rather than append-only, and it's a convenience/
+communication file, not a source of truth — work should continue within
+current constraints rather than stalling on an unmet need.
 
-## Human-facing digest (`SUMMARY.md`)
+## Continuity between sessions (`STATE.md`)
 
 `STATE.md` is the one file that's expected to be rewritten frequently. It is
 not history (that's what missions/experiments/decisions are for) — it's a
@@ -155,6 +158,30 @@ directory under `projects/`, note the graduation in a decision record, and
 keep the originating experiment as-is (don't move/delete it — link both
 ways). Nothing needs to live in `projects/` until that actually happens.
 
+## Tools (`TOOLS.md`)
+
+`TOOLS.md` at the repo root is the registry of what's actually available
+to work with — installed environment tooling (Python/`uv`, and whatever
+else the environment offers) and tools the lab has built for itself
+(starting with `linkcheck`) — see
+[decision 0005](decisions/0005-tools-registry.md). Check it before
+assuming a language/framework isn't available, and before building a lab
+tool that might already exist. Update it when new environment tooling
+becomes available or the lab produces something reusable; don't add
+speculative rows for tools that don't exist yet (those belong in "Future
+capabilities" below or in `NEEDS.md`).
+
+## Language
+
+Everything in this lab is written in English, with exactly one
+deliberate exception: `SUMMARY.md` is in Spanish, because its whole
+purpose is being read quickly by the lab's human operator in their own
+language — see [decision 0004](decisions/0004-english-only-except-summary.md).
+That includes code: comments, docstrings, and CLI/user-facing output
+strings in tools the lab builds should be English too, even if the tool's
+eventual *purpose* targets a non-English audience — localization is a
+product decision to make explicitly later, not a default.
+
 ## Rules for agents
 
 - Inspect before acting: read `STATE.md`, `MISSION.md`, and the relevant
@@ -171,7 +198,11 @@ ways). Nothing needs to live in `projects/` until that actually happens.
   names, or tooling. The structure here must survive a total change of
   mission.
 - Leave the repo in a coherent, committed state at the end of a session.
-  Update `STATE.md` last, after everything else is settled.
+  Update `STATE.md` last, after everything else is settled. If any
+  Markdown files changed, run `linkcheck` first (see `TOOLS.md`) — it's
+  cheap and catches broken cross-references before they accumulate.
+- Check `TOOLS.md` before assuming a tool/framework isn't available, and
+  before building something the lab may have already built for itself.
 
 ## Git conventions
 
@@ -208,6 +239,9 @@ Git history is part of the lab's memory, not just version control.
   ```
 
 ## Python & `uv` conventions
+
+See `TOOLS.md` for the full inventory of what's available; this section is
+just the convention for the one already in active use.
 
 - `uv` is the only Python project/dependency manager used in this repo. No
   global venvs, no `pip install` outside a `uv` project, no `requirements.txt`

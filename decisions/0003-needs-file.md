@@ -1,7 +1,7 @@
 ---
 id: 0003
 title: Add a living needs/asks file for the lab's operator
-status: accepted
+status: superseded
 date: 2026-08-31
 supersedes:
 ---

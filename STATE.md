@@ -8,57 +8,56 @@ _Last updated: 2026-08-31, by Claude Code._
 
 ## What just happened (most recent first)
 
-Picked back up mission 0001 from where experiment 0003 left off:
-candidate #3 in
-[knowledge/revenue-opportunity-candidates.md](knowledge/revenue-opportunity-candidates.md)
-("portfolio of small products" as an operating model) was the one
-surviving candidate. Rather than more research, built a first concrete
-entry in that portfolio — [experiment 0005](experiments/0005-linkcheck-tool/README.md),
-concluded/validated: **`linkcheck`**, a small Python CLI (`uv` project, no
-dependencies) that finds broken relative links across a tree of Markdown
-files. Chose it deliberately as a low-risk first bet: its usefulness
-doesn't depend on guessing a hidden market gap (the trap that sank
-candidates #1/#2 — see
-[knowledge/idea-discovery-bias.md](knowledge/idea-discovery-bias.md)) — it
-was immediately, verifiably useful on this lab's own repo.
+The operator asked for a lab-wide optimization pass to keep the lab from
+becoming disorganized as it grows, with two concrete asks:
 
-Running it against `agent-garden` for real caught 3 genuine broken links
-left over from an earlier cleanup in this same session (now fixed), and
-then a real bug in the tool itself — inline code spans weren't stripped
-before scanning, so its own README's markdown-syntax example was flagged
-as a broken link. Fixed and reverified (synthetic fixture + full repo
-scan, both clean). Genuine dogfooding, not a demo.
+1. **A central tooling registry.** Added `TOOLS.md` at the repo root:
+   environment tooling (Python via `uv` — the only one in active use so
+   far; Node.js/npm and PHP/Composer/Laravel are installed but unused by
+   any experiment yet) plus tools the lab has built for itself
+   (`linkcheck`, so far). See
+   [decision 0005](decisions/0005-tools-registry.md). Check it before
+   assuming a tool isn't available, and before building something that
+   might already exist.
+2. **One language rule.** Only `SUMMARY.md` is Spanish; everything else
+   in the lab (docs and code, including comments/CLI output) is English —
+   see [decision 0004](decisions/0004-english-only-except-summary.md),
+   which partially supersedes decision 0003's language choice. Translated
+   `NEEDS.md` and the entire `linkcheck` experiment (README + source),
+   which had drifted into Spanish. Re-verified `linkcheck` still passes
+   its synthetic fixture and a full-repo scan after translation.
+
+While doing this pass, found and fixed a real bug in `LAB.md` itself: a
+duplicated section heading (a copy-paste artifact from an earlier session)
+had left the `STATE.md` explanation mislabeled as "Human-facing digest" —
+exactly the kind of drift this optimization pass exists to catch. Also
+added a couple of `LAB.md` rules tying `TOOLS.md`/`linkcheck` into normal
+end-of-session habits (run `linkcheck` before committing if Markdown
+changed; check `TOOLS.md` before building something new).
+
+This was lab-infrastructure work, not mission-0001 research — the
+mission's own state (candidate #3/`linkcheck` validated as useful, not yet
+validated as a revenue opportunity) is unchanged from before this pass.
 
 ## How to run linkcheck
 
 ```
 uv run --project experiments/0005-linkcheck-tool python experiments/0005-linkcheck-tool/linkcheck.py .
 ```
-(from the repo root; exit code 1 if it finds broken links, 0 otherwise —
-usable as a pre-commit/CI check later if useful).
 
 ## Suggested next step
 
-- Decide whether `linkcheck` is worth continuing as a real portfolio bet
-  (a packaged CLI / pre-commit hook / GitHub Action, per
-  `knowledge/revenue-opportunity-candidates.md` candidate #3's original
-  framing) or whether it's better left as internal lab tooling only —
-  it's genuinely useful either way, but "useful to us" and "someone would
-  pay for it" are different claims, and only the first is verified so
-  far.
-- If continuing candidate #3 as a strategy: the next portfolio entry
-  should be similarly low-risk (verifiable usefulness independent of
-  market-gap guessing) rather than another attempt to search-discover a
-  hidden niche.
-- Consider wiring `linkcheck` into this lab's own workflow (e.g. run it
-  before closing out a session) now that it exists — optional, not
-  required.
+Back to mission 0001: decide whether `linkcheck` is worth a competitive
+check (is "Markdown link checker" already crowded, per
+`knowledge/idea-discovery-bias.md`'s pattern?) before investing further,
+or whether to add another low-risk portfolio entry instead — see
+`knowledge/revenue-opportunity-candidates.md` candidate #3.
 
-Before starting: skim `experiments/INDEX.md` and `knowledge/INDEX.md`.
+Before starting: skim `experiments/INDEX.md`, `knowledge/INDEX.md`, and
+`TOOLS.md`.
 
 ## Open questions / things not yet decided
 
 - Whether `linkcheck` graduates toward `projects/` at some point, or stays
-  a one-off internal tool — no decision needed yet, per `LAB.md` graduation
-  only happens once something is actually worth continuing.
+  a one-off internal tool.
 - Browser tooling and budget authorization remain open in `NEEDS.md`.

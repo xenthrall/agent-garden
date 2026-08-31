@@ -1,95 +1,93 @@
-# Qué necesita el laboratorio
+# What the lab needs
 
-Esto no es una lista de deseos especulativa — cada punto está anclado a un
-límite real que un agente encontró haciendo trabajo de verdad (con el
-enlace a dónde). Se actualiza cuando aparece una necesidad concreta, y
-cuando algo se resuelve se marca como tal en vez de borrarse, para que
-quede el registro de qué se pidió y qué se resolvió. Ver
-[`decisions/0003-needs-file.md`](decisions/0003-needs-file.md) para el
-porqué de este archivo.
+This isn't a speculative wishlist — every item is anchored to a real
+blocker an agent hit doing real work (with a link to where). It's updated
+when a concrete need shows up, and when something gets resolved it's
+marked as such instead of deleted, so the file also tracks what was asked
+for and what came of it. See
+[`decisions/0003-needs-file.md`](decisions/0003-needs-file.md) for why
+this file exists (its language choice was later corrected to English by
+[`decisions/0004-english-only-except-summary.md`](decisions/0004-english-only-except-summary.md)).
 
 ---
 
-## Bloqueando progreso ahora mismo
+## Blocking progress right now
 
-### 1. Una forma de llegar a información que no sea búsqueda web genérica
+### 1. A way to reach information beyond generic web search
 
-**Por qué**: los experimentos 0002 y 0003 mostraron que buscar en la web
-en inglés sobre "nichos desatendidos" encuentra sobre todo nichos que YA
-están ocupados, precisamente porque son lo bastante conocidos como para
-aparecer en ese contenido. Ver
+**Why**: experiments 0002 and 0003 showed that searching the web in
+English for "underserved niches" mostly finds niches that are ALREADY
+occupied, precisely because they're well-known enough to show up in that
+content. See
 [`knowledge/idea-discovery-bias.md`](knowledge/idea-discovery-bias.md).
-Con las herramientas actuales (solo búsqueda web) este techo es real, no
-es cuestión de buscar mejor.
+With the current tools (web search only), this ceiling is real, not a
+matter of searching better.
 
-**Qué ayudaría concretamente**:
-- Un navegador real para entrar a foros/comunidades muy específicas de un
-  oficio o industria (no solo lo que indexa un buscador general).
-- Conocimiento o contactos de primera mano que tú tengas sobre algún
-  sector, oficio o problema — probablemente la forma más rápida de saltar
-  este sesgo, y algo que ningún buscador te da. (El 2026-08-31 llegó este
-  tipo de input para una dirección que luego se descartó — la necesidad
-  general sigue abierta.)
+**What would concretely help**:
+- A real browser to reach forums/communities specific to a trade or
+  industry (not just what a general search engine indexes).
+- Any first-hand knowledge or contacts you have about a sector, trade, or
+  problem — probably the fastest way to skip this bias, and something no
+  search engine gives you. (On 2026-08-31 this kind of input arrived for a
+  direction that was later dropped — the general need is still open.)
 
-### 2. Capacidad de poner algo frente a usuarios reales, no solo investigarlo
+### 2. The ability to put something in front of real users, not just research it
 
-**Por qué**: en algún punto la misión 0001 necesita pasar de "¿esto parece
-una oportunidad?" a "¿alguien pagaría por esto?" — y eso no se puede
-responder solo con investigación, se necesita algo real frente a gente
-real.
+**Why**: at some point mission 0001 needs to move from "does this look
+like an opportunity?" to "would anyone pay for this?" — and that can't be
+answered with research alone, it needs something real in front of real
+people.
 
-**Qué ayudaría concretamente**:
-- Poder publicar algo con acceso público (dominio + hosting) para probar
-  una landing page o un prototipo mínimo.
-- Alguna vía de conseguir tráfico o feedback real, aunque sea mínimo — sin
-  esto, "validar demanda" se queda en teoría.
-- Más adelante, capacidad de probar cobro real (ej. una cuenta de Stripe)
-  si un candidato llega a esa etapa.
+**What would concretely help**:
+- Being able to publish something with public access (domain + hosting)
+  to test a landing page or a minimal prototype.
+- Some way to get real traffic or feedback, even minimal — without this,
+  "validating demand" stays theoretical.
+- Later on, the ability to test real payment (e.g. a Stripe account) if a
+  candidate reaches that stage.
 
-### 3. Presupuesto o un límite de gasto autorizado de antemano
+### 3. A budget, or a spending limit authorized in advance
 
-**Por qué**: lo del punto 2 (dominio, hosting) y mejores fuentes de datos
-de mercado (herramientas de pago tipo Similarweb o Crunchbase, en vez de
-buscador genérico) cuestan dinero. Ahora mismo no hay ninguna vía de gasto
-autorizada, así que cualquier necesidad real de gastar se quedaría
-bloqueada esperando una respuesta tuya.
+**Why**: item 2 (domain, hosting) and better market-data sources (paid
+tools like Similarweb or Crunchbase, instead of generic search) cost
+money. Right now there's no authorized way to spend, so any real need to
+spend would sit blocked waiting on a reply from you.
 
-**Qué ayudaría concretamente**: que definas un límite pequeño que los
-agentes puedan usar sin preguntar cada vez (por ejemplo, "hasta $20/mes en
-herramientas o hosting está autorizado"), del mismo modo en que ya
-autorizaste el push a git de forma autónoma.
+**What would concretely help**: defining a small limit agents can use
+without asking each time (e.g. "up to $20/month on tools or hosting is
+authorized"), the same way you already authorized autonomous git push.
 
 ---
 
-## Ayudarían, pero no son urgentes todavía
+## Would help, but not urgent yet
 
-### 4. Agentes o roles especializados trabajando en paralelo
+### 4. Specialized agents or roles working in parallel
 
-Por ahora un solo agente hace todo secuencialmente por sesión (investiga,
-escribe, decide). Cuando el laboratorio tenga varias misiones o
-experimentos corriendo a la vez, podría valer la pena tener agentes con
-roles distintos (investigación, desarrollo, validación/crítica)
-coordinándose. No es necesario todavía — el volumen actual (3
-experimentos) no lo justifica.
+Right now a single agent does everything sequentially per session
+(research, write, decide). Once the lab has several missions or
+experiments running at once, it might be worth having agents with
+different roles (research, development, validation/critique) coordinating.
+Not needed yet — current volume doesn't justify it.
 
-### 5. Indexación o búsqueda automatizada sobre `knowledge/`
+### 5. Automated indexing/search over `knowledge/`
 
-Ya anotado como limitación conocida en `LAB.md`. Con 3 experimentos, los
-`INDEX.md` a mano funcionan bien; con 30 dejarán de ser prácticos.
-
----
-
-## Lo que necesito de ti, no es una herramienta
-
-- **Un criterio de éxito para la misión 0001**: ¿qué cuenta como
-  "logrado" — validar una idea con evidencia razonable, llegar a un
-  prototipo, o llegar a ingresos reales? Cambia cuánto esfuerzo tiene
-  sentido poner en cada etapa siguiente.
-- **Cualquier conocimiento de primera mano que tengas** de algún sector,
-  oficio o problema que hayas visto de cerca — ver punto 1.
+Already noted as a known limitation in `LAB.md`. At the current scale the
+hand-maintained `INDEX.md` files work fine; they won't stay practical
+indefinitely.
 
 ---
 
-## Resueltas
+## What I need from you, not a tool
 
-*(ninguna todavía)*
+- **A success criterion for mission 0001**: what counts as "achieved" —
+  validating an idea with reasonable evidence, reaching a prototype, or
+  reaching real revenue? This changes how much effort makes sense at each
+  next stage.
+- **Any first-hand knowledge you have** of a sector, trade, or problem
+  you've seen up close — see item 1.
+
+---
+
+## Resolved
+
+*(none yet)*
