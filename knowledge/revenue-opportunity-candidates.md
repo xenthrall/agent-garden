@@ -1,6 +1,6 @@
 ---
 title: Revenue opportunity candidates (unvalidated)
-sources: [experiments/0001-revenue-opportunity-landscape-scan]
+sources: [experiments/0001-revenue-opportunity-landscape-scan, experiments/0002-payment-recovery-competitive-check]
 updated: 2026-08-31
 ---
 
@@ -38,7 +38,12 @@ general — find 3-5 real practitioners' actual complaints (forums, Reddit,
 trade association sites), and check what tools they already pay for before
 assuming a gap exists.
 
-## 2. Payment recovery / dunning and other narrow financial-ops tools
+## 2. Payment recovery / dunning and other narrow financial-ops tools — DEPRIORITIZED
+
+**Status**: Checked in
+[experiment 0002](../experiments/0002-payment-recovery-competitive-check/README.md)
+and **deprioritized as a generic idea.** Kept here (not deleted) as the
+record of why, per `LAB.md`'s rule against erasing investigated dead ends.
 
 **Idea**: Tools that recover revenue lost to failed card payments/churn
 ("dunning"), or other narrow financial-operations problems (invoicing edge
@@ -49,15 +54,24 @@ niche; structurally plausible because it's a narrow, well-defined technical
 problem sold to businesses that already have money and an obvious ROI
 argument ("we recover $X you're currently losing").
 
-**Confidence**: Low. Only surfaced from listicle-quality sources in this
-scan; no primary source (e.g. a specific named product's public revenue)
-was found in this pass. The ROI-argument logic is sound in the abstract,
-but this space (Stripe itself, Baremetrics, ProfitWell/Paddle, Churn Buster,
-etc.) already has known incumbents that weren't checked in this experiment.
+**Why it's deprioritized**: Stripe gives most of this away free via
+built-in "Smart Retries" (~57% average recovery, plus 20-30% more from
+built-in dunning emails), and the specialist layer above that is already
+occupied by established players — Churn Buster (dedicated to this problem
+since 2013), Baremetrics Recover, Recurly's built-in recovery, plus several
+newer entrants (Churnkey, Revive, ChurnRecovery). A small team would be
+competing against a free baseline and multiple funded specialists with a
+generic offering, not filling a gap.
 
-**Next step if pursued**: Map existing named competitors and their pricing
-before assuming a gap; this niche may already be well-served rather than
-underserved.
+**Confidence**: Medium-high on "generic dunning tool is a bad entry point"
+— based on Stripe's own documentation and a named competitor's public
+founding date, not listicle content. Lower confidence on the specific
+recovery-rate percentages attributed to Baremetrics/comparison sites — see
+experiment 0002's source-quality caveat.
+
+**If revisited**: Only worth another look with a much narrower angle (a
+specific platform, region, or currency the incumbents underserve) — not
+identified so far, and not worth pursuing as a generic idea.
 
 ## 3. "Portfolio of small products" as an operating model
 

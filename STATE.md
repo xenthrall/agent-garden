@@ -8,49 +8,57 @@ _Last updated: 2026-08-31, by Claude Code._
 
 ## What just happened
 
-This session established the laboratory itself (structure, principles,
-conventions — see `LAB.md` and [decision 0001](decisions/0001-laboratory-structure.md)),
-then instantiated the initial mission and ran the first experiment against
-it: a web-research landscape scan for candidate revenue opportunities
-([experiment 0001](experiments/0001-revenue-opportunity-landscape-scan/README.md),
-concluded/inconclusive).
+Following up on the previous session's landscape scan
+([experiment 0001](experiments/0001-revenue-opportunity-landscape-scan/README.md)),
+this session:
 
-The scan's most load-bearing output wasn't a product idea — it was a
-methodology correction: naive "best niche ideas 2026" web searches return
-mostly low-quality SEO/AI-generated content with fabricated-looking
-statistics, and future research needs to target named/primary sources
-instead. See [knowledge/market-research-methodology.md](knowledge/market-research-methodology.md).
+1. Added `SUMMARY.md` — a prose, per-mission digest in Spanish for the lab's
+   human operator, updated only at real milestones (see
+   [decision 0002](decisions/0002-mission-summary-file.md)). Keep it in
+   mind going forward: **when a mission concludes or hits a real
+   finding/pivot, update its section in `SUMMARY.md`**, not just the
+   underlying records.
+2. Ran [experiment 0002](experiments/0002-payment-recovery-competitive-check/README.md):
+   a competitive check on the payment-recovery/dunning candidate from
+   `knowledge/revenue-opportunity-candidates.md`. Concluded *invalidated* —
+   Stripe's own built-in Smart Retries plus established specialists (Churn
+   Buster since 2013, Baremetrics Recover, others) already cover this well;
+   not a realistic generic entry point for a small team. Candidate #2 is
+   marked deprioritized in `knowledge/revenue-opportunity-candidates.md`
+   (kept, not deleted, per `LAB.md`'s rule on preserving dead ends).
 
-It also produced three unvalidated candidate directions in
-[knowledge/revenue-opportunity-candidates.md](knowledge/revenue-opportunity-candidates.md):
-
-1. Vertical workflow/compliance tools for a specific underserved trade.
-2. Payment recovery / dunning or other narrow financial-ops tools.
-3. "Portfolio of small products" as an operating model, rather than a
-   single specific idea (notably resonant with how this lab already works).
-
-No `uv`/Python project has been created yet — this session was research-only,
-no code was needed.
+No `uv`/Python project has been created yet — both experiments so far were
+research-only.
 
 ## Suggested next step
 
-Don't run another broad scan — the useful next step is *narrower*: pick one
-of the three candidates above and validate or kill it with real evidence
-(named competitors and their pricing, a specific target customer's actual
-stated complaints, market size from a checkable source), per
-`knowledge/market-research-methodology.md`'s guidance on sourcing. If a
-candidate survives that, the experiment after that should probably involve
-an actual small prototype (a `uv` Python project or a landing page) rather
-than more research, per `LAB.md`'s preference for evidence over speculation.
+Two candidates remain open in
+[knowledge/revenue-opportunity-candidates.md](knowledge/revenue-opportunity-candidates.md):
 
-Before starting: skim `experiments/INDEX.md` and `knowledge/INDEX.md` so as
-not to repeat the scan.
+1. **Vertical workflow/compliance tools for a specific underserved trade**
+   — needs the same treatment experiment 0002 gave candidate #2: pick one
+   *specific* trade (not "construction" broadly), find real practitioners'
+   actual stated complaints, and check what they already pay for.
+2. **"Portfolio of small products" as an operating model** — this one
+   isn't a product niche to competitor-check; it needs a different kind of
+   validation (e.g. whether a small, cheap-to-build tool idea exists that
+   could serve as a first test of the model), or could be set aside as a
+   "how we might operate" note rather than pursued as its own experiment.
+
+Recommend picking candidate #1 next, narrowing to one trade before
+searching, and continuing to prefer named/primary sources per
+`knowledge/market-research-methodology.md`. If a specific niche survives
+that check, the next experiment after that should probably be a small
+prototype (a `uv` Python project or a landing page) rather than more
+research.
+
+Before starting: skim `experiments/INDEX.md` and `knowledge/INDEX.md`.
 
 ## Open questions / things not yet decided
 
 - Whether/when to add tools beyond the current shell + git + `uv` (browser
   automation, other agents, a database) — noted as "future capabilities" in
   `LAB.md`, not yet needed.
-- At what point (if ever) one of the three candidates should graduate from
-  `experiments/` into `projects/` — premature until at least one has real
-  validation evidence behind it.
+- At what point (if ever) one of the remaining candidates should graduate
+  from `experiments/` into `projects/` — premature until at least one has
+  real demand validation, not just a competitive scan.

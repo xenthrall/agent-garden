@@ -45,6 +45,14 @@ research direction once the laboratory structure itself was established
   and three unvalidated candidate directions (see
   [knowledge/revenue-opportunity-candidates.md](../knowledge/revenue-opportunity-candidates.md)).
   None of the three has been investigated deeply enough to prototype yet.
+- 2026-08-31: Experiment 0002 concluded (invalidated). Checked candidate #2
+  (payment recovery/dunning) against real named competitors and Stripe's
+  own built-in tooling; deprioritized as a generic idea — the space is
+  already well served for free (Stripe Smart Retries) and by established
+  specialists (Churn Buster since 2013, Baremetrics Recover, others). See
+  [experiments/0002-payment-recovery-competitive-check](../experiments/0002-payment-recovery-competitive-check/README.md).
+  Candidates #1 (vertical trade tools) and #3 (portfolio model) remain
+  open and are the next targets for a similar check.
 
 ## Outcome
 

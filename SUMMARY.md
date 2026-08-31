@@ -34,7 +34,18 @@ limitados — priorizando evidencia sobre listas superficiales de ideas.
   herramientas verticales para un oficio específico, herramientas de
   recuperación de pagos ("dunning"), y "portafolio de productos pequeños"
   como modelo de operación.
+- Se investigó a fondo el candidato de recuperación de pagos/dunning
+  (experimento 0002, concluido, resultado invalidado). Conclusión: **es un
+  nicho ya bien cubierto**, no una oportunidad para un equipo nuevo con una
+  propuesta genérica. Stripe ofrece reintentos inteligentes gratis e
+  integrados (~57% de recuperación en promedio), y ya hay especialistas
+  establecidos (Churn Buster desde 2013, Baremetrics Recover, y otros más
+  nuevos como Churnkey). Se descarta como idea genérica, aunque queda
+  registrada la razón en vez de borrarla. Ver
+  [`experiments/0002-payment-recovery-competitive-check/README.md`](experiments/0002-payment-recovery-competitive-check/README.md).
 
-**Estado actual:** las tres direcciones candidatas siguen sin validar en
-profundidad. Ninguna tiene todavía un análisis de competencia real ni un
-prototipo.
+**Estado actual:** quedan dos direcciones candidatas sin descartar
+(herramientas verticales por oficio específico, y "portafolio de productos
+pequeños" como modelo). Ninguna tiene todavía validación de demanda real
+con clientes potenciales ni un prototipo — son el objetivo lógico de la
+próxima sesión de investigación.
