@@ -1,8 +1,0 @@
-[project]
-name = "nexo-prototype"
-version = "0.1.0"
-description = "Prototipo de gestion documental para articulacion con la media (Nexo, experimento 0004)"
-requires-python = ">=3.13"
-dependencies = [
-    "streamlit>=1.62.0",
-]

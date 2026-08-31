@@ -1,7 +1,7 @@
 ---
 id: 0001
 title: Revenue-generating software opportunities
-status: paused
+status: active
 started: 2026-08-31
 ended:
 supersedes:
@@ -66,17 +66,17 @@ research direction once the laboratory structure itself was established
   mission via generic web search looks unlikely without a different
   research input — flagged as a future-capability gap in `../LAB.md`.
 
-- 2026-08-31: Paused (not concluded/abandoned) in favor of
-  [mission 0002](0002-nexo-articulacion-media.md): the lab's operator
-  brought a concrete direction with first-hand domain knowledge (Nexo,
-  educational management for Colombia) — exactly the kind of input
-  [NEEDS.md](../NEEDS.md) had flagged as missing to get past the
-  idea-discovery bias found in experiments 0002/0003. Resumable later if
-  the operator wants to return to open-ended opportunity discovery.
+- 2026-08-31: Paused briefly in favor of a different, separately-scoped
+  direction the operator wanted to try. That direction was tried and then
+  removed from the lab at the operator's explicit request (see git
+  history around 2026-08-31 for what it was, if ever relevant) — this
+  mission was never concluded/abandoned, just set aside.
+- 2026-08-31: Resumed, reactivated at the operator's request to keep
+  working the lab in this direction — "build things that might be useful,
+  or investigate fields that might be useful."
 
 ## Outcome
 
-Paused, not concluded. Findings so far (methodology bias in web-search
-opportunity discovery, two invalidated candidates, one untested strategy-
-level candidate) remain valid and available for a future session to
-resume. See progress log for what to pick back up.
+Not yet concluded. Findings so far (methodology bias in web-search
+opportunity discovery, two invalidated candidates, one untested
+strategy-level candidate) remain valid. See progress log for what's next.

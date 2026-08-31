@@ -13,47 +13,7 @@ para por qué existe este archivo.
 
 ---
 
-## Misión 0002 — Nexo: gestión documental para articulación con la media (activa)
-
-[`missions/0002-nexo-articulacion-media.md`](missions/0002-nexo-articulacion-media.md)
-
-**Objetivo:** construir el MVP de Nexo (tu producto de gestión educativa
-sobre Atlas): un panel para que un colegio haga seguimiento a la
-documentación de estudiantes en procesos de articulación con la media
-(SENA u otras instituciones), donde la lista de documentos requeridos
-varía según la institución. Esta misión reemplazó temporalmente a la 0001
-porque trajiste conocimiento de dominio directo — justo lo que
-`NEEDS.md` había señalado como el mayor obstáculo de la misión anterior.
-
-**Qué ha pasado:**
-
-- Antes de construir nada, se investigó qué documentos exige realmente el
-  SENA para articulación (para no inventar datos) — se encontró una
-  circular real de matrícula con ~6-8 documentos (identidad, certificado
-  de noveno, EPS/SISBEN, compromiso del aprendiz, SOFIA Plus, y 3
-  adicionales solo si el estudiante es menor de edad). Ver
-  [`knowledge/sena-articulacion-documentos.md`](knowledge/sena-articulacion-documentos.md).
-- Se construyó y verificó un **prototipo funcional en Python** (experimento
-  0004, concluido, validado): panel con Streamlit, datos en SQLite, con
-  convenios de documentos configurables (se probó con dos convenios
-  distintos para confirmar que el modelo no asume una lista fija),
-  estudiantes, y seguimiento de estado por documento
-  (pendiente/cargado/validado/rechazado). Se verificó que arranca y
-  responde sin errores; no se pudo probar visualmente en navegador por no
-  tener esa herramienta disponible en el laboratorio. Ver
-  [`experiments/0004-nexo-articulacion-prototype/README.md`](experiments/0004-nexo-articulacion-prototype/README.md)
-  para el detalle, limitaciones conocidas (sin autenticación real,
-  single-tenant, sin auditoría — a propósito, eso lo resuelve Atlas) y
-  próximos pasos sugeridos para portarlo.
-
-**Estado actual:** el modelo de datos y el flujo básico del panel están
-validados como punto de partida para la implementación real en Atlas.
-Falta decidir contigo si se sigue iterando el prototipo en este
-laboratorio o si ya se pasa a construirlo en Atlas/Laravel.
-
----
-
-## Misión 0001 — Oportunidades de negocio con software (pausada)
+## Misión 0001 — Oportunidades de negocio con software (activa)
 
 [`missions/0001-revenue-opportunities.md`](missions/0001-revenue-opportunities.md)
 
@@ -110,9 +70,8 @@ mercados no angloparlantes) que hoy no tiene disponible — queda anotado
 como una limitación de herramientas en `LAB.md`, no resuelto.
 
 **Estado actual:** la investigación por búsqueda web genérica sobre esta
-misión ha tocado un techo real con las herramientas actuales.
-
-**Pausada el 2026-08-31** en favor de la misión 0002 (Nexo) — no
-descartada, no perdida: si en algún momento quieres retomarla, el punto de
-partida sigue siendo el mismo (candidato #3, cambiar de método, o aportar
-conocimiento de un sector que conozcas).
+misión ha tocado un techo real con las herramientas actuales. Se probó
+brevemente una dirección distinta (un producto concreto) y, a tu pedido,
+se descartó por completo — sin dejar rastro en el laboratorio, aunque
+sigue en el historial de git si algún día hace falta. El trabajo continúa
+aquí, retomando por el candidato #3 (portafolio de productos pequeños).
