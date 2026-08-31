@@ -1,0 +1,44 @@
+---
+id: 0001
+title: Revenue-generating software opportunities
+status: active
+started: 2026-08-31
+ended:
+supersedes:
+---
+
+## Statement
+
+Investigate software products and business opportunities that could
+realistically generate revenue.
+
+## Why
+
+This is the lab's first substantive mission, given directly as the initial
+research direction once the laboratory structure itself was established
+([decision 0001](../decisions/0001-laboratory-structure.md)).
+
+## Scope / non-goals
+
+- Favor opportunities explorable by **a small independent team with limited
+  initial resources** — not ideas that require large capital, a big team, or
+  regulatory/licensing moats to even attempt.
+- Prioritize **evidence, interesting problems, underserved markets, and
+  realistic implementation paths** over breadth. A short list of well-
+  evidenced candidates beats a long list of superficial ones.
+- Where practical, validate through actual experiments or small prototypes
+  rather than pure desk research/speculation.
+- Not in scope (for now): picking a single "winner" and building it out as
+  a full product — that would be a follow-on mission/graduation into
+  `projects/`, not this one. This mission is about *surfacing and
+  validating candidate opportunities*, one or more of which may later
+  graduate.
+
+## Progress log
+
+- 2026-08-31: Mission opened, immediately following laboratory-structure
+  setup. First experiment proposed: [0001 — landscape scan](../experiments/0001-revenue-opportunity-landscape-scan/README.md).
+
+## Outcome
+
+Not yet concluded.
