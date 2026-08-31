@@ -73,10 +73,22 @@ research direction once the laboratory structure itself was established
   mission was never concluded/abandoned, just set aside.
 - 2026-08-31: Resumed, reactivated at the operator's request to keep
   working the lab in this direction — "build things that might be useful,
-  or investigate fields that might be useful."
+  or investigate fields that might be useful." Picking back up from where
+  experiment 0003 left off: candidate #3 (portfolio-of-small-products) is
+  the one surviving, untested candidate.
+- 2026-08-31: Experiment 0005 concluded (validated). Built and verified
+  `linkcheck` (Python/`uv` CLI, no dependencies) as the first entry in
+  candidate #3's portfolio strategy, deliberately picking something whose
+  usefulness didn't depend on guessing a hidden market gap — see
+  [experiments/0005-linkcheck-tool](../experiments/0005-linkcheck-tool/README.md).
+  Real dogfooding on this lab's own repo caught 3 genuinely broken links
+  (leftovers from this session's own cleanup) plus a real bug in the tool
+  itself (inline code wasn't stripped before scanning), fixed and
+  reverified. Whether it's also a realistic revenue opportunity (vs. just
+  a good internal tool) is still open — no competitive check run yet.
 
 ## Outcome
 
 Not yet concluded. Findings so far (methodology bias in web-search
-opportunity discovery, two invalidated candidates, one untested
-strategy-level candidate) remain valid. See progress log for what's next.
+opportunity discovery, two invalidated candidates, one candidate now being
+tested) remain valid. See progress log for what's in flight.

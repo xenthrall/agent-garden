@@ -107,3 +107,14 @@ built, independently-validated bets — maps unusually well onto how this lab
 already operates via `experiments/`. Worth keeping in mind as a *shape* for
 follow-on missions even independent of which specific product ideas get
 tried.
+
+**First entry tried**: [experiment 0005](../experiments/0005-linkcheck-tool/README.md) —
+`linkcheck`, a small Python CLI finding broken relative links in Markdown
+trees, picked deliberately because its usefulness is verifiable
+immediately (it found 3 real broken links, plus exposed a real bug in
+itself, on first runs against this lab's own repo) rather than dependent
+on guessing a hidden market gap the way candidates #1/#2 were. Concluded
+validated as *useful*; whether it's validated as a *revenue opportunity*
+(vs. just a good internal tool) is still open — no competitive check run
+yet, deliberately, since utility was the thing being tested here, not
+market gap.

@@ -73,5 +73,24 @@ como una limitación de herramientas en `LAB.md`, no resuelto.
 misión ha tocado un techo real con las herramientas actuales. Se probó
 brevemente una dirección distinta (un producto concreto) y, a tu pedido,
 se descartó por completo — sin dejar rastro en el laboratorio, aunque
-sigue en el historial de git si algún día hace falta. El trabajo continúa
-aquí, retomando por el candidato #3 (portafolio de productos pequeños).
+sigue en el historial de git si algún día hace falta.
+
+- Se retomó por el candidato #3 (portafolio de productos pequeños), pero
+  en vez de más investigación, se construyó una primera pieza real
+  (experimento 0005, concluido, validado): **`linkcheck`**, una
+  herramienta de línea de comandos en Python que encuentra enlaces rotos
+  en árboles de archivos Markdown. Se eligió a propósito porque su
+  utilidad no depende de adivinar un hueco de mercado (el problema que
+  hundió los candidatos #1 y #2) — se puede comprobar de inmediato. Al
+  correrla contra este mismo repositorio, **encontró 3 enlaces rotos
+  reales** (restos de la limpieza de la dirección descartada) y, después,
+  un bug real en la propia herramienta (no ignoraba código inline al
+  buscar enlaces) — ambos corregidos y reverificados. Ver
+  [`experiments/0005-linkcheck-tool/README.md`](experiments/0005-linkcheck-tool/README.md).
+
+**Estado actual:** hay una primera herramienta funcional y genuinamente
+útil, pero todavía no se sabe si es una oportunidad de ingresos real (eso
+necesitaría un chequeo de competencia, deliberadamente no hecho aún) o
+solo una buena herramienta interna del laboratorio. Próximo paso sugerido:
+decidir si vale la pena ese chequeo de mercado, o seguir sumando piezas al
+portafolio con el mismo criterio (utilidad verificable de inmediato).

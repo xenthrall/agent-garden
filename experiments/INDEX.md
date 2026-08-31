@@ -10,3 +10,4 @@ Skim this before starting new work — someone may have already tried it.
 | [0002](0002-payment-recovery-competitive-check/README.md) | [0001](../missions/0001-revenue-opportunities.md) | Payment recovery / dunning — competitive landscape check | concluded | invalidated | 2026-08-31 | 2026-08-31 |
 | [0003](0003-vertical-trade-tools-maturity-check/README.md) | [0001](../missions/0001-revenue-opportunities.md) | Vertical trade tools — maturity check | concluded | invalidated | 2026-08-31 | 2026-08-31 |
 | 0004 | 0002 | *(removed at the operator's request — see git history)* | removed | — | 2026-08-31 | 2026-08-31 |
+| [0005](0005-linkcheck-tool/README.md) | [0001](../missions/0001-revenue-opportunities.md) | linkcheck — primera entrada del candidato #3 | concluded | validated | 2026-08-31 | 2026-08-31 |
