@@ -6,3 +6,4 @@ which product ideas to pursue (that's `experiments/`). See `LAB.md`.
 | ID | Title | Status | Date |
 |---|---|---|---|
 | [0001](0001-laboratory-structure.md) | Establish laboratory structure | accepted | 2026-08-31 |
+| [0002](0002-mission-summary-file.md) | Add a human-facing mission summary file | accepted | 2026-08-31 |

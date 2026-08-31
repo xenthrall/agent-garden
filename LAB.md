@@ -111,6 +111,18 @@ reverse-engineer *why* something is the way it is.
 - If a later decision reverses an earlier one, add a new decision that says
   so and mark the old one `superseded` — don't edit the old one.
 
+## Human-facing digest (`SUMMARY.md`)
+
+`SUMMARY.md` at the repo root is a prose, per-mission summary for the lab's
+human operator to catch up quickly — see
+[decision 0002](decisions/0002-mission-summary-file.md). Unlike everything
+else in this section, it is not an append-only record and not mechanically
+kept current: add or update a mission's section there only when that
+mission concludes or hits a real milestone/finding/pivot worth reporting,
+not for routine progress. It is a convenience index, not a source of truth
+— `missions/`, `experiments/`, and `knowledge/` remain authoritative if it
+ever disagrees with them.
+
 ## Continuity between sessions (`STATE.md`)
 
 `STATE.md` is the one file that's expected to be rewritten frequently. It is

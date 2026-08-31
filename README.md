@@ -17,7 +17,9 @@ Read, in this order:
    conventions; rules of conduct). This almost never changes.
 3. **[MISSION.md](MISSION.md)** — the currently active mission.
 
-Everything else follows from those three files.
+Everything else follows from those three files. If you're the lab's human
+operator rather than an agent, **[SUMMARY.md](SUMMARY.md)** is a faster
+human-readable catch-up on what's happened per mission, in Spanish.
 
 ## Layout
 
