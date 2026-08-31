@@ -113,9 +113,34 @@ sigue en el historial de git si algún día hace falta.
   buscar enlaces) — ambos corregidos y reverificados. Ver
   [`experiments/0005-linkcheck-tool/README.md`](experiments/0005-linkcheck-tool/README.md).
 
-**Estado actual:** hay una primera herramienta funcional y genuinamente
-útil, pero todavía no se sabe si es una oportunidad de ingresos real (eso
-necesitaría un chequeo de competencia, deliberadamente no hecho aún) o
-solo una buena herramienta interna del laboratorio. Próximo paso sugerido:
-decidir si vale la pena ese chequeo de mercado, o seguir sumando piezas al
-portafolio con el mismo criterio (utilidad verificable de inmediato).
+- Se hizo el chequeo de competencia pendiente sobre `linkcheck`
+  (experimento 0006, concluido, resultado invalidado): **ya existen
+  alternativas gratuitas y bien mantenidas** (`lychee`, `markdown-link-check`),
+  y no hay ningún producto de pago en esta categoría. `linkcheck` sigue
+  siendo útil como herramienta interna, pero no es una oportunidad de
+  negocio. Esto reveló un patrón distinto al de los candidatos #1/#2: una
+  herramienta de desarrollador genérica y mecánica es muy probable que ya
+  exista gratis, porque eso es justo lo que el software libre resuelve
+  rápido. Ver
+  [`knowledge/idea-discovery-bias.md`](knowledge/idea-discovery-bias.md)
+  (ampliado con este hallazgo).
+- Con ese filtro más afinado ("útil, pero específico de un contexto que
+  conocemos de primera mano, no algo que cualquier desarrollador querría"),
+  se construyó una segunda pieza (experimento 0007, concluido, validado):
+  **`labcheck`**, que revisa las convenciones propias de este laboratorio
+  (que cada misión/experimento esté indexado, que el estado en `INDEX.md`
+  coincida con el de cada archivo, que no haya IDs duplicados, que las
+  referencias entre experimentos y misiones sean válidas). Como es
+  específica de las convenciones inventadas de este laboratorio, no hay
+  competencia posible que valga la pena chequear. Encontró 3 problemas
+  reales en su primera corrida (experimentos sin registrar en el índice),
+  ya corregidos. Ver
+  [`experiments/0007-lab-consistency-checker/README.md`](experiments/0007-lab-consistency-checker/README.md).
+
+**Estado actual:** el portafolio tiene dos piezas reales
+(`linkcheck`, `labcheck`), ambas útiles como herramientas internas; solo
+`linkcheck` se evaluó como oportunidad de ingresos, y no lo es. Pregunta
+abierta: ¿seguir sumando herramientas específicas de este laboratorio
+(seguras frente al sesgo de mercado, pero sin ningún potencial de negocio
+por diseño), o buscar un punto medio — específico de *algún* contexto
+real, no necesariamente el del propio laboratorio?

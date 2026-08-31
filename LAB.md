@@ -199,8 +199,10 @@ product decision to make explicitly later, not a default.
   mission.
 - Leave the repo in a coherent, committed state at the end of a session.
   Update `STATE.md` last, after everything else is settled. If any
-  Markdown files changed, run `linkcheck` first (see `TOOLS.md`) — it's
-  cheap and catches broken cross-references before they accumulate.
+  Markdown files changed, run `linkcheck` first; if `missions/` or
+  `experiments/` changed, also run `labcheck` (see `TOOLS.md`) — both are
+  cheap and catch broken cross-references or index drift before they
+  accumulate.
 - Check `TOOLS.md` before assuming a tool/framework isn't available, and
   before building something the lab may have already built for itself.
 

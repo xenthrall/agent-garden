@@ -86,9 +86,28 @@ research direction once the laboratory structure itself was established
   itself (inline code wasn't stripped before scanning), fixed and
   reverified. Whether it's also a realistic revenue opportunity (vs. just
   a good internal tool) is still open — no competitive check run yet.
+- 2026-08-31: Experiment 0006 concluded (invalidated). Competitive check
+  on `linkcheck`: free, actively-maintained incumbents (`lychee`,
+  `markdown-link-check`) already cover this, no standalone paid product
+  exists. Surfaced a distinct sub-pattern (generic dev tools are usually
+  already free/open-source) — added as an addendum to
+  [knowledge/idea-discovery-bias.md](../knowledge/idea-discovery-bias.md).
+  `linkcheck` stays validated as internal tooling, just not a product bet.
+- 2026-08-31: Experiment 0007 concluded (validated). Built `labcheck`, a
+  second portfolio entry deliberately narrowed to this lab's own
+  bespoke conventions (frontmatter/ID/`INDEX.md` consistency) rather than
+  "any developer would want this" — see
+  [experiments/0007-lab-consistency-checker](../experiments/0007-lab-consistency-checker/README.md).
+  Found 3 real issues on its first run against this repo (unregistered
+  experiments), fixed as part of concluding it. No competitive check
+  needed — it's specific enough to this lab's own conventions that no
+  generic competitor could exist.
 
 ## Outcome
 
-Not yet concluded. Findings so far (methodology bias in web-search
-opportunity discovery, two invalidated candidates, one candidate now being
-tested) remain valid. See progress log for what's in flight.
+Not yet concluded. Two portfolio entries exist (`linkcheck`, `labcheck`),
+both validated as internal tooling; only `linkcheck` was checked as a
+revenue opportunity and invalidated. Open strategic question: keep adding
+narrowly lab-specific tools (safe from the crowding bias, but with no
+product upside by construction), or look for a middle ground — narrow to
+*a* specific context, not necessarily this lab's own.

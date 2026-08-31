@@ -1,6 +1,6 @@
 ---
-title: Structural bias in search-driven opportunity discovery
-sources: [experiments/0002-payment-recovery-competitive-check, experiments/0003-vertical-trade-tools-maturity-check]
+title: Structural biases in opportunity discovery
+sources: [experiments/0002-payment-recovery-competitive-check, experiments/0003-vertical-trade-tools-maturity-check, experiments/0006-linkcheck-competitive-check]
 updated: 2026-08-31
 ---
 
@@ -61,3 +61,29 @@ For future opportunity-discovery experiments in this lab:
   generic web search. See candidate #3 in
   [revenue-opportunity-candidates.md](revenue-opportunity-candidates.md)
   for a strategy-level candidate this bias doesn't apply to.
+
+## A related but distinct sub-pattern: generic dev tools are already free
+
+[Experiment 0006](../experiments/0006-linkcheck-competitive-check/README.md)
+found the same "already crowded" outcome for a candidate that arrived a
+completely different way — not from a listicle or market-research search
+at all, just something the lab thought was generically useful (a Markdown
+link checker) and built directly. It was already covered, for free, by
+actively-maintained tools (`lychee`, `markdown-link-check`), and no
+standalone paid product for it exists anywhere.
+
+The mechanism above (content repeats what's already known) doesn't apply
+here — nobody searched "best niche ideas" to find this one. The real
+reason is simpler: **a small, mechanical, generically-useful developer
+tool is disproportionately likely to already exist for free**, because
+that's precisely the shape of problem the open-source ecosystem absorbs
+fastest — narrow scope, a clear spec, no domain judgment required, broad
+appeal to unpaid maintainers who want exactly that tool for themselves.
+
+**How to apply this**: "immediately verifiable usefulness" (the selection
+rule from experiment 0005, chosen specifically to dodge the bias above) is
+not by itself enough to dodge *this* pattern. Add a second filter when
+picking a portfolio entry (candidate #3): prefer something narrow to a
+specific, first-hand-known context — this lab's own bespoke conventions,
+a domain the operator knows directly — over "any developer would find
+this handy," which is exactly the shape that's already free.

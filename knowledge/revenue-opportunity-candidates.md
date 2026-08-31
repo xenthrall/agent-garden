@@ -114,7 +114,16 @@ trees, picked deliberately because its usefulness is verifiable
 immediately (it found 3 real broken links, plus exposed a real bug in
 itself, on first runs against this lab's own repo) rather than dependent
 on guessing a hidden market gap the way candidates #1/#2 were. Concluded
-validated as *useful*; whether it's validated as a *revenue opportunity*
-(vs. just a good internal tool) is still open — no competitive check run
-yet, deliberately, since utility was the thing being tested here, not
-market gap.
+validated as *useful*. [Experiment 0006](../experiments/0006-linkcheck-competitive-check/README.md)
+then checked whether it's also a *revenue opportunity* — **invalidated**:
+free, actively-maintained incumbents (`lychee`, `markdown-link-check`)
+already cover this, and no standalone paid product for it exists. This
+exposed a related but distinct bias from #1/#2 — generic, mechanical dev
+tools are disproportionately likely to already be free/open-source — see
+[knowledge/idea-discovery-bias.md](idea-discovery-bias.md)'s addendum.
+`linkcheck` stays validated as internal lab tooling; it's just not a
+product bet by itself.
+
+**Second entry tried**: [experiment 0007](../experiments/0007-lab-consistency-checker/README.md) —
+applying the sharper filter from that addendum (narrow to this lab's own
+first-hand-known context, not "any developer would want this").

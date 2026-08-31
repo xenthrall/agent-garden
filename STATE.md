@@ -8,56 +8,66 @@ _Last updated: 2026-08-31, by Claude Code._
 
 ## What just happened (most recent first)
 
-The operator asked for a lab-wide optimization pass to keep the lab from
-becoming disorganized as it grows, with two concrete asks:
+Continued mission 0001 autonomously (operator said to keep working
+without stopping) from the last checkpoint (`linkcheck`, validated as
+useful, revenue-opportunity question left open):
 
-1. **A central tooling registry.** Added `TOOLS.md` at the repo root:
-   environment tooling (Python via `uv` — the only one in active use so
-   far; Node.js/npm and PHP/Composer/Laravel are installed but unused by
-   any experiment yet) plus tools the lab has built for itself
-   (`linkcheck`, so far). See
-   [decision 0005](decisions/0005-tools-registry.md). Check it before
-   assuming a tool isn't available, and before building something that
-   might already exist.
-2. **One language rule.** Only `SUMMARY.md` is Spanish; everything else
-   in the lab (docs and code, including comments/CLI output) is English —
-   see [decision 0004](decisions/0004-english-only-except-summary.md),
-   which partially supersedes decision 0003's language choice. Translated
-   `NEEDS.md` and the entire `linkcheck` experiment (README + source),
-   which had drifted into Spanish. Re-verified `linkcheck` still passes
-   its synthetic fixture and a full-repo scan after translation.
+1. **[Experiment 0006](experiments/0006-linkcheck-competitive-check/README.md)**
+   (concluded, invalidated): ran the competitive check `linkcheck` was
+   missing. Free, actively-maintained incumbents (`lychee`,
+   `markdown-link-check`) already cover this space; no standalone paid
+   product for it exists anywhere. `linkcheck` keeps its validated status
+   as internal tooling — it's just not a product bet.
+2. Surfaced a **distinct sub-pattern** from this: unlike candidates #1/#2
+   (crowded because they were commonly *named* as opportunities), this one
+   was crowded because it's a generic, mechanical dev tool — exactly the
+   shape open source absorbs fast, for free. Added as an addendum to
+   [knowledge/idea-discovery-bias.md](knowledge/idea-discovery-bias.md),
+   with a sharper filter for the next portfolio pick: narrow to a
+   specific, first-hand-known context, not "any developer would want
+   this."
+3. **[Experiment 0007](experiments/0007-lab-consistency-checker/README.md)**
+   (concluded, validated): built `labcheck`, applying that filter
+   directly — a tool checking this lab's *own* bespoke conventions
+   (frontmatter validity, `INDEX.md` consistency, no duplicate IDs, valid
+   mission references), which no generic competitor could exist for by
+   construction. Found 3 real issues on its first run against this repo
+   (0006/0007 not yet registered in `experiments/INDEX.md`), fixed as
+   part of concluding it. Verified with the real repo first, then
+   synthetic fixtures covering the check paths the real repo's current
+   clean state didn't exercise (status drift, dangling mission reference,
+   id/filename mismatch, invalid status value) — all four detected
+   correctly.
+4. Registered both tools in `TOOLS.md`, and added a `LAB.md` habit: run
+   `labcheck` alongside `linkcheck` before closing a session if
+   `missions/`/`experiments/` changed.
 
-While doing this pass, found and fixed a real bug in `LAB.md` itself: a
-duplicated section heading (a copy-paste artifact from an earlier session)
-had left the `STATE.md` explanation mislabeled as "Human-facing digest" —
-exactly the kind of drift this optimization pass exists to catch. Also
-added a couple of `LAB.md` rules tying `TOOLS.md`/`linkcheck` into normal
-end-of-session habits (run `linkcheck` before committing if Markdown
-changed; check `TOOLS.md` before building something new).
-
-This was lab-infrastructure work, not mission-0001 research — the
-mission's own state (candidate #3/`linkcheck` validated as useful, not yet
-validated as a revenue opportunity) is unchanged from before this pass.
-
-## How to run linkcheck
+## How to run the lab's tools
 
 ```
 uv run --project experiments/0005-linkcheck-tool python experiments/0005-linkcheck-tool/linkcheck.py .
+uv run --project experiments/0007-lab-consistency-checker python experiments/0007-lab-consistency-checker/labcheck.py .
 ```
+(from the repo root; both exit 1 if they find a problem). Both ran clean
+against this repo as of this update.
 
 ## Suggested next step
 
-Back to mission 0001: decide whether `linkcheck` is worth a competitive
-check (is "Markdown link checker" already crowded, per
-`knowledge/idea-discovery-bias.md`'s pattern?) before investing further,
-or whether to add another low-risk portfolio entry instead — see
-`knowledge/revenue-opportunity-candidates.md` candidate #3.
+Open strategic question for candidate #3 (portfolio of small products),
+named explicitly in `SUMMARY.md`: keep adding tools narrowly specific to
+this lab's own conventions (safe from the crowding bias, but with no
+product upside by construction, per experiment 0007's Learnings) — or
+look for a middle ground: narrow to *a* specific first-hand-known
+context, just not necessarily this lab's own (which would need either the
+operator's domain knowledge, per `NEEDS.md` item 1, or picking a
+different, real, external context to build for).
 
 Before starting: skim `experiments/INDEX.md`, `knowledge/INDEX.md`, and
 `TOOLS.md`.
 
 ## Open questions / things not yet decided
 
-- Whether `linkcheck` graduates toward `projects/` at some point, or stays
-  a one-off internal tool.
+- The strategic question above.
+- Whether `linkcheck`/`labcheck` graduate toward `projects/` at some
+  point, or stay one-off internal tools.
 - Browser tooling and budget authorization remain open in `NEEDS.md`.
