@@ -38,6 +38,13 @@ research direction once the laboratory structure itself was established
 
 - 2026-08-31: Mission opened, immediately following laboratory-structure
   setup. First experiment proposed: [0001 — landscape scan](../experiments/0001-revenue-opportunity-landscape-scan/README.md).
+- 2026-08-31: Experiment 0001 concluded (inconclusive). Produced two
+  knowledge entries: a methodology correction (naive web search over-
+  represents low-quality SEO content for "best niche ideas" queries — see
+  [knowledge/market-research-methodology.md](../knowledge/market-research-methodology.md))
+  and three unvalidated candidate directions (see
+  [knowledge/revenue-opportunity-candidates.md](../knowledge/revenue-opportunity-candidates.md)).
+  None of the three has been investigated deeply enough to prototype yet.
 
 ## Outcome
 

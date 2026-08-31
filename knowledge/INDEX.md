@@ -6,3 +6,5 @@ experiment(s) that produced it. See `LAB.md` for how this differs from
 
 | Topic | Summary | Last updated |
 |---|---|---|
+| [market-research-methodology](market-research-methodology.md) | Generic "best niche ideas" web searches return unreliable SEO-generated content; target primary/named sources instead | 2026-08-31 |
+| [revenue-opportunity-candidates](revenue-opportunity-candidates.md) | Three unvalidated candidate directions from the first landscape scan, with sourcing/confidence | 2026-08-31 |

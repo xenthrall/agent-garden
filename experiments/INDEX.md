@@ -6,3 +6,4 @@ Skim this before starting new work — someone may have already tried it.
 
 | ID | Mission | Title | Status | Outcome | Started | Ended |
 |---|---|---|---|---|---|---|
+| [0001](0001-revenue-opportunity-landscape-scan/README.md) | [0001](../missions/0001-revenue-opportunities.md) | Revenue opportunity landscape scan | concluded | inconclusive | 2026-08-31 | 2026-08-31 |
