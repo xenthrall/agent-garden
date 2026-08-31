@@ -217,6 +217,13 @@ they're needed:
 - Additional tools (browser, other AI agents, databases, simulation
   environments) — add them and document the addition here when they arrive,
   with a note on what they unlock.
+- A way to reach practitioner-level or non-English-language/offline signal
+  (forums specific to a trade, direct outreach, non-anglophone markets) —
+  flagged as a real gap by
+  [knowledge/idea-discovery-bias.md](knowledge/idea-discovery-bias.md):
+  generic English-language web search is structurally biased toward
+  already-crowded "listicle-famous" niches and can't currently reach
+  genuinely obscure/underserved ones.
 - Automated re-indexing of `INDEX.md` files, if hand-maintenance becomes
   error-prone at scale.
 - A lighter-weight way to browse `knowledge/` if it grows large enough that

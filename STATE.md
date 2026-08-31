@@ -8,49 +8,65 @@ _Last updated: 2026-08-31, by Claude Code._
 
 ## What just happened
 
-Following up on the previous session's landscape scan
-([experiment 0001](experiments/0001-revenue-opportunity-landscape-scan/README.md)),
-this session:
+Two more experiments concluded this session, both invalidating a candidate
+from `knowledge/revenue-opportunity-candidates.md`:
 
-1. Added `SUMMARY.md` — a prose, per-mission digest in Spanish for the lab's
-   human operator, updated only at real milestones (see
-   [decision 0002](decisions/0002-mission-summary-file.md)). Keep it in
-   mind going forward: **when a mission concludes or hits a real
-   finding/pivot, update its section in `SUMMARY.md`**, not just the
-   underlying records.
-2. Ran [experiment 0002](experiments/0002-payment-recovery-competitive-check/README.md):
-   a competitive check on the payment-recovery/dunning candidate from
-   `knowledge/revenue-opportunity-candidates.md`. Concluded *invalidated* —
-   Stripe's own built-in Smart Retries plus established specialists (Churn
-   Buster since 2013, Baremetrics Recover, others) already cover this well;
-   not a realistic generic entry point for a small team. Candidate #2 is
-   marked deprioritized in `knowledge/revenue-opportunity-candidates.md`
-   (kept, not deleted, per `LAB.md`'s rule on preserving dead ends).
+- [Experiment 0002](experiments/0002-payment-recovery-competitive-check/README.md):
+  payment recovery/dunning — deprioritized (Stripe's free built-in tooling
+  + established specialists like Churn Buster since 2013).
+- [Experiment 0003](experiments/0003-vertical-trade-tools-maturity-check/README.md):
+  vertical trade tools, checked via its most-repeated example (field
+  service software) — invalidated (mature category: Housecall Pro,
+  ServiceTitan, Jobber, GPS Insight, etc.).
 
-No `uv`/Python project has been created yet — both experiments so far were
-research-only.
+**The important part isn't the two invalidations individually — it's the
+pattern across them**, written up in
+[knowledge/idea-discovery-bias.md](knowledge/idea-discovery-bias.md): a
+niche commonly named "underserved" in generic English-language web/SaaS
+content is, by that fact, already known and likely occupied. Generic web
+search is structurally biased toward finding already-crowded niches, not
+open ones. This isn't the same issue as
+`knowledge/market-research-methodology.md` (source quality/fabricated
+stats) — it holds even for accurate claims.
+
+Practical consequence: 2 of the 3 original candidates are now
+invalidated/deprioritized. Only candidate #3 ("portfolio of small
+products" as an operating *model*, not a specific niche) is untouched by
+this bias, since it doesn't depend on finding one hidden niche. Repeating
+the same web-search method on other commonly-named verticals
+(construction, healthcare CRM, compliance-as-a-service, etc.) is expected
+to hit the same wall — don't.
+
+Flagged a real tooling gap in `LAB.md`'s "Future capabilities": this lab
+currently can't reach practitioner-level, non-English, or offline signal —
+which is probably what's needed to find a genuinely underserved niche
+rather than a well-known one.
+
+No `uv`/Python project created yet — all three experiments so far have
+been research-only.
 
 ## Suggested next step
 
-Two candidates remain open in
-[knowledge/revenue-opportunity-candidates.md](knowledge/revenue-opportunity-candidates.md):
+Generic web research on this specific question (find a hidden underserved
+software niche) has hit a real ceiling with current tools. Options for the
+next session, roughly in order of what seems most promising:
 
-1. **Vertical workflow/compliance tools for a specific underserved trade**
-   — needs the same treatment experiment 0002 gave candidate #2: pick one
-   *specific* trade (not "construction" broadly), find real practitioners'
-   actual stated complaints, and check what they already pay for.
-2. **"Portfolio of small products" as an operating model** — this one
-   isn't a product niche to competitor-check; it needs a different kind of
-   validation (e.g. whether a small, cheap-to-build tool idea exists that
-   could serve as a first test of the model), or could be set aside as a
-   "how we might operate" note rather than pursued as its own experiment.
+1. **Pursue candidate #3 as a strategy, not a niche search** — e.g. look at
+   what made specific self-reported "portfolio" indie hackers pick their
+   individual small products, or consider what a first cheap/fast
+   prototype in that model would look like, rather than more "what's
+   underserved" research.
+2. **Change research method** rather than repeating it — e.g. look for
+   signal in places other than generic startup-content web search (this
+   lab doesn't currently have tooling for that; would need to be scoped).
+3. **Ask the lab's operator** whether they have first-hand domain knowledge
+   of any specific underserved problem — flagged in `SUMMARY.md` as a live
+   option, since this is exactly the kind of practitioner-level signal the
+   current toolset can't reach on its own.
 
-Recommend picking candidate #1 next, narrowing to one trade before
-searching, and continuing to prefer named/primary sources per
-`knowledge/market-research-methodology.md`. If a specific niche survives
-that check, the next experiment after that should probably be a small
-prototype (a `uv` Python project or a landing page) rather than more
-research.
+Don't propose a 4th generic "is category X underserved" experiment on
+another commonly-named vertical — per `knowledge/idea-discovery-bias.md`,
+expect the same negative result for the same structural reason.
 
 Before starting: skim `experiments/INDEX.md` and `knowledge/INDEX.md`.
 
@@ -58,7 +74,9 @@ Before starting: skim `experiments/INDEX.md` and `knowledge/INDEX.md`.
 
 - Whether/when to add tools beyond the current shell + git + `uv` (browser
   automation, other agents, a database) — noted as "future capabilities" in
-  `LAB.md`, not yet needed.
-- At what point (if ever) one of the remaining candidates should graduate
-  from `experiments/` into `projects/` — premature until at least one has
-  real demand validation, not just a competitive scan.
+  `LAB.md`. The idea-discovery-bias finding makes the case for one of these
+  (a way to reach practitioner/non-English/offline signal) more concrete
+  than before, but it's still not built.
+- Whether mission 0001 should pivot strategy (e.g. toward candidate #3, or
+  toward asking the operator for domain leads) rather than continuing pure
+  web-search discovery — not yet decided, proposed as options above.

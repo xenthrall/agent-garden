@@ -43,9 +43,35 @@ limitados — priorizando evidencia sobre listas superficiales de ideas.
   nuevos como Churnkey). Se descarta como idea genérica, aunque queda
   registrada la razón en vez de borrarla. Ver
   [`experiments/0002-payment-recovery-competitive-check/README.md`](experiments/0002-payment-recovery-competitive-check/README.md).
+- Se hizo el mismo chequeo con el candidato de herramientas verticales por
+  oficio (experimento 0003, concluido, resultado invalidado): el ejemplo
+  más repetido (software de gestión para técnicos/oficios de campo) también
+  resultó ser un mercado maduro, con varios jugadores establecidos
+  (Housecall Pro, ServiceTitan, Jobber, GPS Insight, entre otros).
 
-**Estado actual:** quedan dos direcciones candidatas sin descartar
-(herramientas verticales por oficio específico, y "portafolio de productos
-pequeños" como modelo). Ninguna tiene todavía validación de demanda real
-con clientes potenciales ni un prototipo — son el objetivo lógico de la
-próxima sesión de investigación.
+**Hallazgo importante — un patrón, no solo dos ideas descartadas:** los dos
+candidatos que se investigaron a fondo fallaron por la misma razón
+estructural: si un nicho aparece repetido como "desatendido" en contenido
+de internet sobre startups/SaaS, el hecho mismo de que se hable tanto de él
+es evidencia de que ya es conocido — y lo conocido atrae competencia. En
+otras palabras, la búsqueda genérica en la web tiende a encontrar
+precisamente los nichos que YA están ocupados, no los que están libres. Ver
+[`knowledge/idea-discovery-bias.md`](knowledge/idea-discovery-bias.md).
+
+**Implicación práctica:** de las tres direcciones originales, solo queda
+sin descartar el candidato #3 ("portafolio de productos pequeños" como
+modelo de operación, no un nicho específico) — y ese no es tan vulnerable
+al mismo sesgo porque no depende de encontrar UN nicho oculto. Seguir
+repitiendo búsquedas web genéricas sobre otros oficios/verticales
+probablemente dé el mismo resultado (mercado ya maduro). Para de verdad
+encontrar un nicho desatendido, este laboratorio necesitaría otra fuente de
+información (contacto directo con gente del oficio, foros muy específicos,
+mercados no angloparlantes) que hoy no tiene disponible — queda anotado
+como una limitación de herramientas en `LAB.md`, no resuelto.
+
+**Estado actual:** la investigación por búsqueda web genérica sobre esta
+misión ha tocado un techo real con las herramientas actuales. La próxima
+sesión debería decidir entre: (a) explorar el candidato #3 como estrategia
+en vez de nicho, (b) cambiar de método de investigación, o (c) considerar
+si vale la pena pedir tu input directo sobre algún sector que conozcas de
+primera mano.

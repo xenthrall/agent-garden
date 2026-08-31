@@ -7,4 +7,5 @@ experiment(s) that produced it. See `LAB.md` for how this differs from
 | Topic | Summary | Last updated |
 |---|---|---|
 | [market-research-methodology](market-research-methodology.md) | Generic "best niche ideas" web searches return unreliable SEO-generated content; target primary/named sources instead | 2026-08-31 |
-| [revenue-opportunity-candidates](revenue-opportunity-candidates.md) | Three unvalidated candidate directions from the first landscape scan, with sourcing/confidence | 2026-08-31 |
+| [revenue-opportunity-candidates](revenue-opportunity-candidates.md) | Three candidate directions from the first landscape scan; #1 and #2 invalidated, #3 still open | 2026-08-31 |
+| [idea-discovery-bias](idea-discovery-bias.md) | Niches commonly named "underserved" in web content are usually already crowded — a structural bias, not just a source-quality issue | 2026-08-31 |

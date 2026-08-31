@@ -53,6 +53,18 @@ research direction once the laboratory structure itself was established
   [experiments/0002-payment-recovery-competitive-check](../experiments/0002-payment-recovery-competitive-check/README.md).
   Candidates #1 (vertical trade tools) and #3 (portfolio model) remain
   open and are the next targets for a similar check.
+- 2026-08-31: Experiment 0003 concluded (invalidated). Checked candidate #1
+  (vertical trade tools) against its most-repeated concrete example
+  (field-service software) — already a mature category with several
+  established incumbents. Combined with experiment 0002, this surfaced a
+  broader pattern: niches commonly named "underserved" in web content
+  tend to already be crowded precisely because they're commonly named —
+  see [knowledge/idea-discovery-bias.md](../knowledge/idea-discovery-bias.md)
+  (new). Two of three original candidates are now invalidated/deprioritized;
+  only candidate #3 (portfolio-of-small-products, a strategy rather than a
+  niche) remains untouched by this pattern. Further progress on this
+  mission via generic web search looks unlikely without a different
+  research input — flagged as a future-capability gap in `../LAB.md`.
 
 ## Outcome
 

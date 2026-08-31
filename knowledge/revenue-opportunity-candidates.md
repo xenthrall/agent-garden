@@ -1,6 +1,6 @@
 ---
 title: Revenue opportunity candidates (unvalidated)
-sources: [experiments/0001-revenue-opportunity-landscape-scan, experiments/0002-payment-recovery-competitive-check]
+sources: [experiments/0001-revenue-opportunity-landscape-scan, experiments/0002-payment-recovery-competitive-check, experiments/0003-vertical-trade-tools-maturity-check]
 updated: 2026-08-31
 ---
 
@@ -14,7 +14,12 @@ listicle-sourced claims are low-confidence even where repeated across
 multiple sites, since those sites likely share the same underlying
 AI-generated content pool rather than being independent corroboration.
 
-## 1. Vertical workflow/compliance tools for specific underserved trades
+## 1. Vertical workflow/compliance tools for specific underserved trades — INVALIDATED AS FRAMED
+
+**Status**: Checked in
+[experiment 0003](../experiments/0003-vertical-trade-tools-maturity-check/README.md)
+and **invalidated as originally framed.** Kept here (not deleted) as the
+record of why, per `LAB.md`'s rule against erasing investigated dead ends.
 
 **Idea**: Narrow, workflow-specific software for a single trade or
 profession that currently relies on spreadsheets/paper/generic tools —
@@ -27,16 +32,22 @@ consistent with a real, well-known pattern in bootstrapped software (vertical
 SaaS beating horizontal SaaS for small teams, because a narrow niche has
 less competition and easier-to-reach customers).
 
-**Confidence**: Low-medium. The *pattern* (vertical > horizontal for small
-teams) is a widely-repeated, plausible piece of startup conventional wisdom
-independent of this scan's sources. The *specific* stats used to back it in
-this scan (e.g. "87% of contractors use spreadsheets") are unverified and
-should not be repeated as fact.
+**Why it's invalidated as framed**: The concrete example most repeated
+(field-service/trade workflow software) turned out to already be a mature
+category with multiple established incumbents (Housecall Pro, ServiceTitan,
+Jobber, GPS Insight, ServiceTrade, Simpro). More broadly: this candidate and
+candidate #2 both failed for the *same structural reason* — a niche that's
+commonly named as "underserved" in startup content is, by that fact,
+already known to founders and likely occupied. Written up as
+[knowledge/idea-discovery-bias.md](idea-discovery-bias.md).
 
-**Next step if pursued**: Pick one specific trade, not "construction" in
-general — find 3-5 real practitioners' actual complaints (forums, Reddit,
-trade association sites), and check what tools they already pay for before
-assuming a gap exists.
+**What's NOT invalidated**: the general strategy of building narrow,
+vertical software — only the specific examples this scan surfaced, which
+came from generic web search and are therefore biased toward already-known,
+already-crowded categories (see `idea-discovery-bias.md`). A genuinely
+underserved specific trade may still exist; finding one likely requires a
+different kind of input than this lab currently has tooling for (see that
+knowledge file's "How to apply this").
 
 ## 2. Payment recovery / dunning and other narrow financial-ops tools — DEPRIORITIZED
 
