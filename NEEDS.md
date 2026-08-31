@@ -22,12 +22,16 @@ aparecer en ese contenido. Ver
 Con las herramientas actuales (solo búsqueda web) este techo es real, no
 es cuestión de buscar mejor.
 
-**Qué ayudaría concretamente**:
-- Un navegador real para entrar a foros/comunidades muy específicas de un
-  oficio o industria (no solo lo que indexa un buscador general).
-- Conocimiento o contactos de primera mano que tú tengas sobre algún
-  sector, oficio o problema — probablemente la forma más rápida de saltar
-  este sesgo, y algo que ningún buscador te da.
+**Parcialmente resuelta el 2026-08-31**: el conocimiento de dominio de
+primera mano llegó — el operador trajo la dirección de Nexo (misión 0002)
+con contexto real del sector educativo colombiano, saltándose este sesgo
+por completo para esa misión. Ver
+[`missions/0002-nexo-articulacion-media.md`](missions/0002-nexo-articulacion-media.md).
+**Sigue pendiente** la parte de herramienta: un navegador real para entrar
+a foros/comunidades muy específicas cuando haga falta investigar algo que
+no venga ya con conocimiento de dominio directo (por ejemplo, si en Nexo
+se necesita investigar requisitos de otra institución articuladora
+distinta al SENA).
 
 ### 2. Capacidad de poner algo frente a usuarios reales, no solo investigarlo
 

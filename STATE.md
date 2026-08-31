@@ -4,87 +4,76 @@ _Last updated: 2026-08-31, by Claude Code._
 
 ## Active mission
 
-[0001 — Revenue-generating software opportunities](MISSION.md) (active).
+**[0002 — Nexo: gestión documental para articulación con la media](MISSION.md)**
+(active). [Mission 0001](missions/0001-revenue-opportunities.md) (revenue
+opportunities) is **paused**, not concluded — see it for where to resume if
+the operator wants to return.
 
 ## What just happened (most recent first)
 
-Added `NEEDS.md` — a living, Spanish-language list of concrete things the
-lab needs from its operator to keep scaling (tools, data access, budget,
-decisions), each grounded in a real blocker already hit (see
-[decision 0003](decisions/0003-needs-file.md)). Update it when a future
-session hits a genuine new blocker; don't speculatively list nice-to-haves.
+The operator redirected the lab to a concrete product build: **Nexo**, an
+educational-management product they're building on their own Laravel
+boilerplate ("Atlas", multi-tenant/modular — not in this repo). This
+session:
 
-Earlier this session:
+1. Paused mission 0001, opened
+   [mission 0002](missions/0002-nexo-articulacion-media.md) with the full
+   product context the operator gave (Nexo/Atlas relationship, MVP scope:
+   document management for secondary-education articulation, e.g. with
+   SENA in Colombia).
+2. Researched real SENA articulation document requirements before building
+   anything, rather than inventing data —
+   [knowledge/sena-articulacion-documentos.md](knowledge/sena-articulacion-documentos.md)
+   (a real school's enrollment circular, ~6-8 documents, 3 of them only
+   for minors).
+3. Built and verified a working prototype —
+   [experiment 0004](experiments/0004-nexo-articulacion-prototype/README.md),
+   **concluded/validated**: Python (`uv` project) + Streamlit + SQLite, in
+   `experiments/0004-nexo-articulacion-prototype/`. Data model: convenio
+   (articulation agreement) → configurable required-document types →
+   estudiante → per-student document status
+   (pendiente/cargado/validado/rechazado). Verified with isolated data-
+   logic checks (seeded two different convenios, confirmed the
+   minors-only document rule works) and a headless server boot (`curl`
+   200, `/_stcore/health` ok, no errors in log) — **not** verified
+   visually in a browser, since this lab has no browser tool (see
+   `NEEDS.md`).
+4. Marked the "conocimiento de dominio" need in `NEEDS.md` partially
+   resolved — the operator's domain knowledge is exactly what mission
+   0001 was missing to get past the idea-discovery bias.
 
-Two more experiments concluded this session, both invalidating a candidate
-from `knowledge/revenue-opportunity-candidates.md`:
+## How to run the prototype
 
-- [Experiment 0002](experiments/0002-payment-recovery-competitive-check/README.md):
-  payment recovery/dunning — deprioritized (Stripe's free built-in tooling
-  + established specialists like Churn Buster since 2013).
-- [Experiment 0003](experiments/0003-vertical-trade-tools-maturity-check/README.md):
-  vertical trade tools, checked via its most-repeated example (field
-  service software) — invalidated (mature category: Housecall Pro,
-  ServiceTitan, Jobber, GPS Insight, etc.).
+```
+cd experiments/0004-nexo-articulacion-prototype
+uv run streamlit run app.py
+```
 
-**The important part isn't the two invalidations individually — it's the
-pattern across them**, written up in
-[knowledge/idea-discovery-bias.md](knowledge/idea-discovery-bias.md): a
-niche commonly named "underserved" in generic English-language web/SaaS
-content is, by that fact, already known and likely occupied. Generic web
-search is structurally biased toward finding already-crowded niches, not
-open ones. This isn't the same issue as
-`knowledge/market-research-methodology.md` (source quality/fabricated
-stats) — it holds even for accurate claims.
-
-Practical consequence: 2 of the 3 original candidates are now
-invalidated/deprioritized. Only candidate #3 ("portfolio of small
-products" as an operating *model*, not a specific niche) is untouched by
-this bias, since it doesn't depend on finding one hidden niche. Repeating
-the same web-search method on other commonly-named verticals
-(construction, healthcare CRM, compliance-as-a-service, etc.) is expected
-to hit the same wall — don't.
-
-Flagged a real tooling gap in `LAB.md`'s "Future capabilities": this lab
-currently can't reach practitioner-level, non-English, or offline signal —
-which is probably what's needed to find a genuinely underserved niche
-rather than a well-known one.
-
-No `uv`/Python project created yet — all three experiments so far have
-been research-only.
+First run creates `data/nexo_prototype.db` (SQLite, gitignored) seeded
+with two example convenios and five example students.
 
 ## Suggested next step
 
-Generic web research on this specific question (find a hidden underserved
-software niche) has hit a real ceiling with current tools. Options for the
-next session, roughly in order of what seems most promising:
+Decide with the operator whether to keep iterating the Python prototype in
+this lab (e.g. add a second role — coordinator who validates vs.
+instructor who uploads, already hinted at by the cargado/validado status
+distinction) or move straight to implementing this module in Atlas
+(Laravel). If the operator has real screenshots/feedback from opening the
+prototype in a browser themselves, that's the first real UX validation
+this lab can't do on its own — worth asking for.
 
-1. **Pursue candidate #3 as a strategy, not a niche search** — e.g. look at
-   what made specific self-reported "portfolio" indie hackers pick their
-   individual small products, or consider what a first cheap/fast
-   prototype in that model would look like, rather than more "what's
-   underserved" research.
-2. **Change research method** rather than repeating it — e.g. look for
-   signal in places other than generic startup-content web search (this
-   lab doesn't currently have tooling for that; would need to be scoped).
-3. **Ask the lab's operator** whether they have first-hand domain knowledge
-   of any specific underserved problem — flagged in `SUMMARY.md` as a live
-   option, since this is exactly the kind of practitioner-level signal the
-   current toolset can't reach on its own.
-
-Don't propose a 4th generic "is category X underserved" experiment on
-another commonly-named vertical — per `knowledge/idea-discovery-bias.md`,
-expect the same negative result for the same structural reason.
+Not yet decided: what "convenio" should look like structurally in Atlas
+(a reusable catalog of articulating institutions with document templates,
+vs. each school defining its own from scratch) — flagged as an open
+question in experiment 0004's "Next" section, not resolved by the
+prototype.
 
 Before starting: skim `experiments/INDEX.md` and `knowledge/INDEX.md`.
 
 ## Open questions / things not yet decided
 
-- Whether/when to add tools beyond the current shell + git + `uv` (browser
-  automation, other agents, a database) — noted as "future capabilities" in
-  `LAB.md`. The idea-discovery-bias finding makes the case for one of these
-  (a way to reach practitioner/non-English/offline signal) more concrete
-  than before, but it's still not built.
-- Whether mission 0001 should pivot strategy (e.g. toward candidate #3, or
-  toward asking the operator for domain leads) rather than continuing pure
-  web-search discovery — not yet decided, proposed as options above.
+- Whether/when to add a browser tool — this session hit its limit again
+  (couldn't visually verify the Streamlit UI); noted in `NEEDS.md`.
+- Whether mission 0001 gets resumed later, and when.
+- Structural modeling of "convenio" for the real Atlas implementation
+  (see experiment 0004's Next section).
