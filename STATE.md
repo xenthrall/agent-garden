@@ -6,7 +6,15 @@ _Last updated: 2026-08-31, by Claude Code._
 
 [0001 — Revenue-generating software opportunities](MISSION.md) (active).
 
-## What just happened
+## What just happened (most recent first)
+
+Added `NEEDS.md` — a living, Spanish-language list of concrete things the
+lab needs from its operator to keep scaling (tools, data access, budget,
+decisions), each grounded in a real blocker already hit (see
+[decision 0003](decisions/0003-needs-file.md)). Update it when a future
+session hits a genuine new blocker; don't speculatively list nice-to-haves.
+
+Earlier this session:
 
 Two more experiments concluded this session, both invalidating a candidate
 from `knowledge/revenue-opportunity-candidates.md`:

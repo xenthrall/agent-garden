@@ -123,7 +123,20 @@ not for routine progress. It is a convenience index, not a source of truth
 — `missions/`, `experiments/`, and `knowledge/` remain authoritative if it
 ever disagrees with them.
 
-## Continuity between sessions (`STATE.md`)
+## Needs (`NEEDS.md`)
+
+`NEEDS.md` at the repo root is where agents record what the lab actually
+needs to keep progressing — tools, data/knowledge access, resources, or a
+decision only the operator can make — see
+[decision 0003](decisions/0003-needs-file.md). Only add an entry when a
+real blocker was hit doing real work (link the experiment/knowledge file
+that surfaced it); don't speculatively list tools that might someday help.
+When something gets resolved, mark it resolved in place rather than
+deleting it. Like `SUMMARY.md`, it's a convenience/communication file, not
+a source of truth, and work should continue within current constraints
+rather than stalling on an unmet need.
+
+## Human-facing digest (`SUMMARY.md`)
 
 `STATE.md` is the one file that's expected to be rewritten frequently. It is
 not history (that's what missions/experiments/decisions are for) — it's a

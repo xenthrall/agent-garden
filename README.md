@@ -19,7 +19,9 @@ Read, in this order:
 
 Everything else follows from those three files. If you're the lab's human
 operator rather than an agent, **[SUMMARY.md](SUMMARY.md)** is a faster
-human-readable catch-up on what's happened per mission, in Spanish.
+human-readable catch-up on what's happened per mission, and
+**[NEEDS.md](NEEDS.md)** lists what agents have identified they need from
+you to keep the lab progressing — both in Spanish.
 
 ## Layout
 
