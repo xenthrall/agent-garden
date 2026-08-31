@@ -60,7 +60,33 @@ not just another thing to search for.
 
 - 2026-08-31: Mission opened, replacing mission 0001 (paused, not
   concluded) at the operator's request.
+- 2026-08-31: Experiment 0008 concluded (validated). Built `agentlog`,
+  which mines this repo's own git history (via its `Agent:`/
+  `Co-Authored-By:` trailer convention) into real attribution analytics —
+  the first direct application of this mission's scope note. Verified
+  against `git log --shortstat`'s independently computed totals (exact
+  match). Real findings: 93% of commits (99.5% of changed lines) so far
+  are agent-authored in a single continuous session; the multi-agent
+  collaboration convention exists in `LAB.md` but has never actually been
+  exercised. Published as a visual field log (Artifact) built on the
+  tool's data — see
+  [experiments/0008-agent-attribution-analytics](../experiments/0008-agent-attribution-analytics/README.md).
+
+- 2026-08-31: Experiment 0009 concluded (validated). Distilled this
+  session's own real disruptions (a mission opened and fully deleted, a
+  language rule broken and fixed, tools catching real drift) into eight
+  evidence-backed patterns for long-running single-agent workspaces —
+  [knowledge/agent-workspace-patterns.md](../knowledge/agent-workspace-patterns.md)
+  (new). Explicitly caveated as n=1 session, n=1 agent, n=1 repository —
+  hypotheses to keep testing, not settled conclusions.
 
 ## Outcome
 
-Not yet concluded.
+Not yet concluded. Two concrete outputs so far: real attribution data
+about this lab's own operation (experiment 0008), and a distilled,
+evidence-backed set of operational patterns (experiment 0009). Both point
+at the same open next question: this lab has been single-agent and
+single-session throughout — genuine multi-agent collaboration (a
+different named agent tool contributing, per `LAB.md`'s convention) is
+the most valuable next event to test these patterns against, whenever it
+happens.

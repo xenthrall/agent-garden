@@ -1,0 +1,6 @@
+[project]
+name = "agentlog"
+version = "0.1.0"
+description = "Extracts multi-agent attribution analytics from this repo's own git history"
+requires-python = ">=3.13"
+dependencies = []

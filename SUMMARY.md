@@ -32,7 +32,43 @@ de misión anterior) es evidencia de primera mano sobre el tema — no solo
 algo más que buscar en internet. La misión explícitamente prioriza usar
 esa experiencia propia antes que investigación web genérica.
 
-**Qué ha pasado:** recién abierta, todavía sin experimentos.
+**Qué ha pasado:**
+
+- Primer movimiento (experimento 0008, concluido, resultado validado):
+  se construyó **`agentlog`**, que analiza el propio historial de git de
+  este laboratorio (usando la convención de trailers `Agent:`/
+  `Co-Authored-By:` que ya existía) y lo convierte en datos reales sobre
+  cómo ha operado el laboratorio hasta ahora. Se verificó cruzando sus
+  totales contra `git log --shortstat` — coincidieron exactamente.
+  **Hallazgo real**: 93% de los commits (99.5% de las líneas cambiadas)
+  hasta ahora fueron escritos por un solo agente en una sola sesión
+  continua; la convención de colaboración multi-agente existe en
+  `LAB.md` pero nunca se ha usado todavía. Con esos datos se publicó
+  también un panel visual (Artifact) mostrando la actividad de commits,
+  autoría agente-vs-humano, y resultados de experimentos — todo con
+  datos reales de este mismo repositorio. Ver
+  [`experiments/0008-agent-attribution-analytics/README.md`](experiments/0008-agent-attribution-analytics/README.md).
+
+- Segundo movimiento (experimento 0009, concluido, resultado validado):
+  se destilaron los propios sucesos de esta sesión (una misión abierta y
+  luego borrada por completo, una regla de idioma rota y corregida,
+  herramientas que atraparon errores reales) en **ocho patrones
+  operativos con evidencia concreta** para laboratorios de un solo agente
+  de larga duración — cosas como "un solo archivo de continuidad, aparte
+  de la historia", "los IDs no se reutilizan ni cuando se borra
+  contenido", "las herramientas de auto-verificación que el propio
+  laboratorio se construye realmente atrapan errores". Se documentó
+  explícitamente como hipótesis (una sola sesión, un solo agente), no
+  como conclusión definitiva. Ver
+  [`knowledge/agent-workspace-patterns.md`](knowledge/agent-workspace-patterns.md).
+
+**Estado actual:** dos resultados concretos — datos reales sobre cómo ha
+operado el laboratorio (0008), y un conjunto de patrones destilados con
+evidencia (0009). Ambos apuntan a la misma pregunta abierta: este
+laboratorio ha sido, hasta ahora, trabajo de un solo agente en una sola
+sesión — ejercitar colaboración multi-agente de verdad (otra herramienta
+de IA distinta contribuyendo, no solo subagentes del mismo asistente) es
+el próximo evento más valioso para poner a prueba estos patrones.
 
 ---
 
