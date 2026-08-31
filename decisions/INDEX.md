@@ -1,0 +1,8 @@
+# Decision index
+
+Significant decisions about how the lab itself is structured or run — not
+which product ideas to pursue (that's `experiments/`). See `LAB.md`.
+
+| ID | Title | Status | Date |
+|---|---|---|---|
+| [0001](0001-laboratory-structure.md) | Establish laboratory structure | accepted | 2026-08-31 |
